@@ -1,0 +1,2424 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>수변전설비 미믹 계통도</title>
+<meta name="theme-color" content="#2563eb">
+<meta name="description" content="CellArkBio 원주 cGMP 수변전설비 미믹 계통도 - 전기안전관리자용">
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="미믹 계통도">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxOTIgMTkyIj48cmVjdCB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE5MiIgcng9IjQyIiBmaWxsPSIjMjU2M2ViIi8+PGcgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiPjxsaW5lIHgxPSI5NiIgeTE9IjMyIiB4Mj0iOTYiIHkyPSI2OCIvPjxjaXJjbGUgY3g9Ijk2IiBjeT0iODYiIHI9IjE4Ii8+PGNpcmNsZSBjeD0iOTYiIGN5PSIxMDYiIHI9IjE4Ii8+PGxpbmUgeDE9Ijk2IiB5MT0iMTI0IiB4Mj0iOTYiIHkyPSIxNjAiLz48bGluZSB4MT0iNDgiIHkxPSIxNjAiIHgyPSIxNDQiIHkyPSIxNjAiLz48bGluZSB4MT0iNjAiIHkxPSIxNjAiIHgyPSI2MCIgeTI9IjE3NiIvPjxsaW5lIHgxPSIxMzIiIHkxPSIxNjAiIHgyPSIxMzIiIHkyPSIxNzYiLz48L2c+PC9zdmc+">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#f8f9fb;--bg2:#ffffff;--bus:#1d4ed8;--bus-light:#dbeafe;--line:#94a3b8;--la:#1d4ed8;--text:#1e293b;--dim:#64748b;--green:#16a34a;--accent:#2563eb;--pbg:#ffffff;--pbdr:#e2e8f0;--sym:#334155;--cbg:#f1f5f9;--cbdr:#cbd5e1}
+html,body{background:var(--bg);color:var(--text);font-family:'Segoe UI','Apple SD Gothic Neo',sans-serif;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+.hdr{background:var(--bg2);border-bottom:1px solid var(--pbdr);padding:14px 16px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100}
+.hdr h1{font-size:15px;font-weight:700}.hdr .sub{font-size:11px;color:var(--dim);margin-top:2px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:p 2s infinite}
+@keyframes p{0%,100%{opacity:1}50%{opacity:.5}}
+.sbar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 14px;background:var(--bg2);border-bottom:1px solid var(--pbdr)}
+.si{text-align:center;padding:8px 4px;background:var(--bg);border-radius:8px}.si .v{font-size:17px;font-weight:700;color:var(--accent)}.si .l{font-size:9px;color:var(--dim);margin-top:3px}
+.tabs{display:flex;background:var(--bg2);border-bottom:1px solid var(--pbdr);position:sticky;top:52px;z-index:99}
+.tab{flex:1;text-align:center;padding:10px 0;font-size:13px;font-weight:600;color:var(--dim);cursor:pointer;border-bottom:2px solid transparent;transition:all .2s}
+.tab.active{color:var(--accent);border-bottom-color:var(--accent)}.tab:active{opacity:.6}
+.page{display:none;padding:12px 4px 100px;min-height:calc(100vh - 180px)}.page.active{display:block}
+svg.m{width:100%;height:auto;display:block}svg.m text{font-family:'Segoe UI','Apple SD Gothic Neo',sans-serif}
+.bus{stroke:var(--bus);stroke-width:3}.fa{stroke:var(--la);stroke-width:1.5}.gl{stroke:var(--sym);stroke-width:1.5}
+.ng{cursor:pointer}.ng:active{opacity:.6}
+.search-bar{margin:8px 12px 0;display:flex;align-items:center;gap:8px;background:var(--bg2);border:1px solid var(--pbdr);border-radius:10px;padding:10px 12px;position:relative}
+.search-bar .search-ico{width:18px;height:18px;color:var(--dim);flex-shrink:0}
+.search-bar input{flex:1;border:none;outline:none;background:transparent;font-size:14px;color:var(--text);font-family:inherit}
+.search-bar input::placeholder{color:var(--dim);font-size:13px}
+.search-clear{color:var(--dim);font-size:14px;cursor:pointer;padding:0 4px}.search-clear:active{opacity:.5}
+.search-results{margin:0 12px}
+.sr-summary{font-size:12px;color:var(--dim);padding:10px 4px 6px;font-weight:600}
+.sr-item{background:var(--bg2);border:1px solid var(--pbdr);border-radius:10px;padding:12px 14px;margin-bottom:8px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;transition:all .15s}
+.sr-item:active{transform:scale(.98);background:var(--bg)}
+.sr-item .sr-info{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.sr-item .sr-badge{font-size:9px;font-weight:700;padding:3px 7px;border-radius:6px;flex-shrink:0}
+.sr-badge.panel{background:#ede9fe;color:#7c3aed}.sr-badge.cub{background:#dbeafe;color:#2563eb}.sr-badge.emg{background:#dcfce7;color:#16a34a}
+.sr-item .sr-txt{min-width:0}
+.sr-item .sr-nm{font-size:13px;font-weight:600;color:var(--text)}
+.sr-item .sr-loc{font-size:10px;color:var(--dim);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sr-item .sr-hit{font-size:10px;color:#7c3aed;margin-top:3px;font-weight:600}
+.sr-item .sr-arr{color:var(--dim);font-size:16px;flex-shrink:0;margin-left:8px}
+.sr-empty{text-align:center;color:var(--dim);font-size:13px;padding:24px 12px}
+.sub-cub{background:var(--bg2);border:1px solid var(--pbdr);border-radius:10px;padding:14px 16px;margin:8px 12px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;transition:all .15s}
+.sub-cub:active{transform:scale(.98);background:var(--bg)}.sub-cub .info{display:flex;align-items:center;gap:10px}
+.sub-cub .icon{width:36px;height:36px;border-radius:8px;background:var(--cbg);border:1px solid var(--cbdr);display:flex;align-items:center;justify-content:center}.sub-cub .icon svg{width:18px;height:18px}
+.sub-cub .nm{font-size:13px;font-weight:600}.sub-cub .desc{font-size:10px;color:var(--dim);margin-top:2px}.sub-cub .arrow{color:var(--dim);font-size:16px}
+.do{position:fixed;inset:0;background:rgba(0,0,0,.3);z-index:200;display:none;align-items:flex-end;justify-content:center}.do.show{display:flex}
+.dp{background:var(--pbg);border:1px solid var(--pbdr);border-radius:16px 16px 0 0;width:100%;max-width:440px;max-height:70vh;overflow-y:auto;padding:20px 16px 32px;animation:su .25s ease-out;box-shadow:0 -4px 24px rgba(0,0,0,.08)}
+@keyframes su{from{transform:translateY(100%)}to{transform:translateY(0)}}
+.dp .hd{width:36px;height:4px;background:#cbd5e1;border-radius:2px;margin:0 auto 16px}.dp h2{font-size:16px;font-weight:700;margin-bottom:4px}
+.dp .tb{display:inline-block;font-size:10px;padding:3px 10px;border-radius:6px;background:var(--bus-light);color:var(--accent);font-weight:600;margin-bottom:12px}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.sc{background:var(--bg);border:1px solid var(--pbdr);border-radius:8px;padding:10px}.sc .k{font-size:9px;color:var(--dim)}.sc .vv{font-size:14px;font-weight:600;margin-top:4px}.sc .vv.bl{color:var(--accent)}
+.lv-section-title{font-size:13px;font-weight:700;color:var(--text);padding:16px 16px 4px;display:flex;align-items:center;gap:6px}
+.lv-section-title .badge{font-size:9px;font-weight:600;background:var(--bus-light);color:var(--accent);padding:2px 8px;border-radius:4px}
+.pdf-btn{display:flex;align-items:center;justify-content:center;gap:6px;margin:12px;padding:12px;border-radius:10px;background:var(--accent);color:#fff;font-size:13px;font-weight:600;border:none;cursor:pointer;width:calc(100% - 24px);transition:all .15s}
+.pdf-btn:active{transform:scale(.97);opacity:.9}.pdf-btn:disabled{background:var(--dim);cursor:not-allowed}.pdf-btn svg{width:16px;height:16px;flex-shrink:0}
+
+/* Fullscreen Panel Modal */
+.fm{position:fixed;inset:0;background:var(--bg);z-index:300;display:none;flex-direction:column;overflow:hidden}
+.fm.show{display:flex}
+.fm-hdr{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:var(--bg2);border-bottom:1px solid var(--pbdr);flex-shrink:0}
+.fm-hdr h2{font-size:14px;font-weight:700;color:var(--text)}
+.fm-hdr .fm-sub{font-size:10px;color:var(--dim);margin-top:2px}
+.fm-close{width:32px;height:32px;border-radius:8px;border:1px solid var(--pbdr);background:var(--bg);display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;color:var(--dim);flex-shrink:0}
+.fm-close:active{opacity:.6}
+.fm-body{flex:1;overflow-y:auto;padding:12px 8px 80px}
+.fm-body svg{width:100%;height:auto;display:block}
+.fm-info{margin:12px 8px;padding:12px;background:var(--bg2);border:1px solid var(--pbdr);border-radius:10px}
+.fm-info .fi-row{display:flex;justify-content:space-between;padding:4px 0;font-size:11px;border-bottom:1px solid var(--bg)}
+.fm-info .fi-row:last-child{border:none}
+.fm-info .fi-k{color:var(--dim);font-weight:500}
+.fm-info .fi-v{color:var(--text);font-weight:600}
+.fm-highlight{margin:12px 8px;padding:14px 16px;background:linear-gradient(135deg,#dbeafe 0%,#ede9fe 100%);border:1.5px solid var(--accent);border-radius:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px;box-shadow:0 2px 8px rgba(37,99,235,.08)}
+.fm-hl-item{display:flex;flex-direction:column;gap:4px}
+.fm-hl-item .lab{font-size:9.5px;color:var(--accent);font-weight:700;letter-spacing:.5px;display:flex;align-items:center;gap:4px}
+.fm-hl-item .lab::before{content:'';width:6px;height:6px;background:var(--accent);border-radius:50%}
+.fm-hl-item .val{font-size:13px;color:var(--text);font-weight:700;padding-left:10px}
+.fm-section{font-size:11px;font-weight:700;color:var(--accent);padding:12px 8px 4px}
+</style>
+</head>
+<body>
+<div class="hdr"><div><h1>수변전설비 미믹 계통도</h1><div class="sub">CellArkBio 원주 cGMP | 전기안전관리자 수용가 현황</div></div><div class="dot"></div></div>
+<div class="sbar"><div class="si"><div class="v">22.9kV</div><div class="l">수전전압</div></div><div class="si"><div class="v">4,000kW</div><div class="l">계약전력</div></div><div class="si"><div class="v">4,000kVA</div><div class="l">변압기 총용량</div></div></div>
+<div class="tabs"><div class="tab active" data-page="main" onclick="goTab('main')">계통도</div><div class="tab" data-page="lv1" onclick="goTab('lv1')">LV1 상세</div><div class="tab" data-page="lv2" onclick="goTab('lv2')">LV2 상세</div></div>
+
+<div class="search-bar">
+  <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+  <input type="text" id="searchInput" placeholder="설비/부하 검색 (예: 실외기, 멸균기, 충전기)" oninput="doSearch(this.value)" autocomplete="off">
+  <span class="search-clear" id="searchClear" onclick="clearSearch()" style="display:none">✕</span>
+</div>
+<div class="search-results" id="searchResults"></div>
+
+<!-- MAIN PAGE -->
+<div class="page active" id="pg-main"><div id="capture-main"><svg class="m" id="svg" viewBox="0 0 380 1500" xmlns="http://www.w3.org/2000/svg"></svg>
+<div class="lv-section-title">LV1 하위 큐비클 <span class="badge">3개</span></div>
+<div class="sub-cub" onclick="goTab('lv1')"><div class="info"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/></svg></div><div><div class="nm">LV1-1</div><div class="desc">전등/동력 — 14회로</div></div></div><div class="arrow">›</div></div>
+<div class="sub-cub" onclick="goTab('lv1')"><div class="info"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/></svg></div><div><div class="nm">LV1-2</div><div class="desc">ACB/BUS DUCT/동력반 — 6회로</div></div></div><div class="arrow">›</div></div>
+<div class="sub-cub" onclick="goTab('lv1')"><div class="info"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="23"/></svg></div><div><div class="nm">LV1-3</div><div class="desc">태양광 연계</div></div></div><div class="arrow">›</div></div>
+<div class="lv-section-title" style="margin-top:12px">LV2 하위 큐비클 <span class="badge">4개</span></div>
+<div class="sub-cub" onclick="goTab('lv2')"><div class="info"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/></svg></div><div><div class="nm">LV2-1</div><div class="desc">외조기/동력반 — 6회로</div></div></div><div class="arrow">›</div></div>
+<div class="sub-cub" onclick="goTab('lv2')"><div class="info"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="3" y1="9" x2="21" y2="9"/></svg></div><div><div class="nm">LV2-2</div><div class="desc">터널멸균기/공조 — 9회로</div></div></div><div class="arrow">›</div></div>
+<div class="sub-cub" onclick="goTab('lv2')"><div class="info"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="nm">LV2-3</div><div class="desc">발전기 연계 — 6회로</div></div></div><div class="arrow">›</div></div>
+<div class="sub-cub" onclick="goTab('lv2')"><div class="info"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="nm">LV2-4</div><div class="desc">발전기 연계 — 12회로</div></div></div><div class="arrow">›</div></div>
+</div>
+<button class="pdf-btn" onclick="exportPNG('main')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>계통도 이미지 저장 (PNG)</button>
+</div>
+
+<!-- LV1 PAGE -->
+<div class="page" id="pg-lv1"><div id="capture-lv1">
+<div class="lv-section-title" style="margin-bottom:8px"><span style="cursor:pointer;color:#2563eb;font-size:16px" onclick="goTab('main')">‹</span> LV1 상세 계통도</div>
+<svg class="m" id="svgLv1" viewBox="0 0 380 1800" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+<button class="pdf-btn" onclick="exportPNG('lv1')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>LV1 이미지 저장 (PNG)</button>
+</div>
+
+<!-- LV2 PAGE -->
+<div class="page" id="pg-lv2"><div id="capture-lv2">
+<div class="lv-section-title" style="margin-bottom:8px"><span style="cursor:pointer;color:#2563eb;font-size:16px" onclick="goTab('main')">‹</span> LV2 상세 계통도</div>
+<svg class="m" id="svgLv2" viewBox="0 0 380 1800" xmlns="http://www.w3.org/2000/svg"></svg>
+</div>
+<button class="pdf-btn" onclick="exportPNG('lv2')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>LV2 이미지 저장 (PNG)</button>
+</div>
+
+<!-- FULLSCREEN PANEL MODAL -->
+<div class="fm" id="fm">
+  <div class="fm-hdr">
+    <div><h2 id="fm-title"></h2><div class="fm-sub" id="fm-sub"></div></div>
+    <div class="fm-close" onclick="closeFM()">✕</div>
+  </div>
+  <div class="fm-body" id="fm-body"></div>
+</div>
+
+<div class="do" id="ov" onclick="cl(event)"><div class="dp" onclick="event.stopPropagation()"><div class="hd"></div><div id="dc"></div></div></div>
+
+<script>
+// ═══ DATA ═══
+var D={
+  incoming:{n:'한전 인입',t:'수전설비',s:{'수전전압':'22.9kV-Y','상수':'3상 4선','계약전력':'4,000kW','수전방식':'1회선 수전','인입선':'FR-CNCO-W 60sq/1C','전선관':'ELP150Ø × 1, EMPTY ELP150Ø','긍장':'100m'}},
+  pad_sw:{n:'PAD S/W',t:'패드 스위치 (한전 인입)',s:{'위치':'한전 계량 측','용도':'한전 ↔ 수용가 분리','전압':'22.9kV-Y'}},
+  ch:{n:'C.H',t:'케이블헤드',s:{'정격':'24kV','용도':'케이블 종단처리','위치':'SHV1 상부'}},
+  vd:{n:'V.D',t:'전압 표시기',s:{'정격':'24kV','용도':'활선 표시 (Voltage Detector)','위치':'SHV1 입력측'}},
+  lbs:{n:'L.B.S',t:'부하개폐기 (Load Break Switch)',s:{'극수':'3P','정격전압':'24kV','정격전류':'630A','차단용량':'20kA','조작방식':'MOTOR DRIVING TYPE','설치위치':'SHV1','접지':'F-GV 120SQ'}},
+  la:{n:'L.A (LIGHTNING ARRESTER)',t:'피뢰기',s:{'정격전압':'18kV','방전전류':'2.5kA','형식':'W/D.S. TYPE','설치위치':'SHV1','접지':'F-GV 120SQ'}},
+  vcb1:{n:'V.C.B (SHV2,3)',t:'진공차단기',s:{'정격전압':'24kV','정격전류':'630A','차단용량':'520MVA','단락용량':'12.5kA','형식':'Vacuum Circuit Breaker'}},
+  vcb2:{n:'V.C.B (SHV4,5)',t:'진공차단기',s:{'정격전압':'24kV','정격전류':'630A','차단용량':'520MVA','단락용량':'12.5kA','형식':'Vacuum Circuit Breaker'}},
+  pf1:{n:'P.F (SHV4,5)',t:'전력퓨즈 (한류형)',s:{'수량':'3EA','정격전압':'24kV','정격전류':'F:1A','형식':'한류형','용도':'P.T 1차측 보호','특이사항':'P.T와 일체형'}},
+  pt45:{n:'P.T (SHV4,5)',t:'전압변성기',s:{'PT비':'13.2kV/110V','용도':'2차측 전압 측정','특이사항':'P.F와 일체형 / 디지털 계전기 입력'}},
+  sa45:{n:'S.A × 3 (SHV4,5)',t:'서지어레스터',s:{'수량':'3개','정격전압':'18kV','용도':'서지 보호','접지':'F-GV 120SQ'}},
+  ct1:{n:'C.T × 3 (SHV4,5)',t:'변류기',s:{'변류비':'150/5A','수량':'3개 (3상)','용도':'보호/계측 겸용'}},
+  ctt:{n:'CTT (Current Test Terminal)',t:'전류시험단자',s:{'용도':'CT 2차측 전류 시험·점검','위치':'SHV4,5','특징':'활선상태에서 안전 점검 가능'}},
+  ptt:{n:'PTT (Potential Test Terminal)',t:'전압시험단자',s:{'용도':'PT 2차측 전압 시험·점검','위치':'SHV4,5','특징':'활선상태에서 안전 점검 가능'}},
+  dgr:{n:'디지털 계전기 (SHV4,5)',t:'멀티 보호·계측 통합 장치',s:{'계측기능':'A·V·kW·kWh·F·VAR·VARH·PF','보호계전기능':'OCR·OCGR·UVR·OVR·POR','설치위치':'SHV4,5','데이터':'CT/PT 2차측 신호 입력'}},
+  dm_var:{n:'DM·Var',t:'디지털미터·무효전력계',s:{'유형':'전자식 한전지급','용도':'전력량 계량 (한전 공식 계량)','연결':'M.O.F 2차측'}},
+  mof:{n:'M.O.F',t:'계기용 변성기',s:{'상수':'3상 4선','PT비':'13.2kV/110V','CT비':'150/5A','과전류강도':'40In','용도':'한전 계량'}},
+  pf1:{n:'P.F',t:'전력퓨즈 (SHV4,5)',s:{'수량':'3EA','정격전압':'24kV','퓨즈전류':'F:1A','형식':'한류형'}},
+  vcb2:{n:'V.C.B',t:'진공차단기 (SHV4,5)',s:{'정격전압':'24kV','정격전류':'630A','차단용량(MVA)':'520MVA'}},
+  pf_t1:{n:'P.F (TR1전단)',t:'전력퓨즈',s:{'수량':'3EA','극수':'3P','정격전압':'25.8kV','정격':'200AF','퓨즈전류':'65A FUSE'}},
+  pf_t2:{n:'P.F (TR2전단)',t:'전력퓨즈',s:{'수량':'3EA','극수':'3P','정격전압':'25.8kV','정격':'200AF','퓨즈전류':'65A FUSE'}},
+  tr1:{n:'TR-1',t:'몰드변압기',s:{'형식':'MOLD TYPE','상수':'3상','용량':'2,000kVA','1차전압':'22.9kV','2차전압':'380/220V'}},
+  tr2:{n:'TR-2',t:'몰드변압기',s:{'형식':'MOLD TYPE','상수':'3상','용량':'2,000kVA','1차전압':'22.9kV','2차전압':'380/220V'}},
+  pt1:{n:'P.T',t:'계기용 변압기 (LV1)',s:{'위치':'ACB-1 전단'}},acb1:{n:'ACB-1',t:'기중차단기 (LV1)',s:{'극수':'4P','정격전압':'600V','정격전류':'3,200A','차단용량':'65kA'}},
+  ct_l1:{n:'C.T',t:'변류기 (LV1)',s:{'변류비':'4,000/5A','위치':'ACB-1 후단'}},
+  pt2:{n:'P.T',t:'계기용 변압기 (LV2)',s:{'위치':'ACB-2 전단'}},acb2:{n:'ACB-2',t:'기중차단기 (LV2)',s:{'극수':'4P','정격전압':'600V','정격전류':'3,200A','차단용량':'65kA'}},
+  ct_l2:{n:'C.T',t:'변류기 (LV2)',s:{'변류비':'4,000/5A','위치':'ACB-2 후단'}},
+  tie:{n:'TIE ACB',t:'모선연락 차단기',s:{'극수':'4P','정격전압':'600V','정격전류':'3,200A','차단용량':'65kA','위치':'LV1-LV2 간'}},
+  ats_lv2:{n:'A.T.S',t:'자동절체스위치',s:{'극수':'4P','정격전압':'600V','차단용량':'65kA','정격전류':'1,250A'}},
+  gen:{n:'비상발전기 (EMG)',t:'Emergency Generator',s:{'상수':'3상 4선','전압':'380V/220V','주파수':'60Hz','용량(kW)':'600kW','용량(kVA)':'750kVA','냉각방식':'공냉식','연료탱크':'별치형','연계회로':'LV2-3, LV2-4 (비상부하)'}},
+  gen_acb:{n:'발전기 ACB',t:'발전기 출력 차단기',s:{'극수':'4P','정격전압':'600V','정격전류':'1,250A','차단용량':'65kA','용도':'비상발전기 출력 → LV2-3/2-4 절체','연동':'ATS와 인터록'}},
+  busbar_lv1:{n:'BUS BAR (LV1)',t:'모선',s:{'규격':'10t × 100 × 2'}},
+  busbar_lv2:{n:'BUS BAR (LV2)',t:'모선',s:{'규격':'10t × 100 × 2'}},
+  // LV1-1
+  lv11_1:{n:'LN-1A',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'125AF/100AT','차단용량':'37kA'}},
+  lv11_2:{n:'LN-1B',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA'}},
+  lv11_3:{n:'LN-1C',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'250AF/150AT','차단용량':'37kA'}},
+  lv11_4:{n:'LN-1D',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'250AF/225AT','차단용량':'37kA'}},
+  lv11_5:{n:'MCC-NA',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'125AF/100AT','차단용량':'37kA'}},
+  lv11_6:{n:'MCC-NB',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'125AF/50AT','차단용량':'37kA'}},
+  lv11_7:{n:'PP-전기차',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'250AF/175AT','차단용량':'37kA'}},
+  lv11_8:{n:'PP-AIR',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'400AF/350AT','차단용량':'50kA'}},
+  lv11_9:{n:'SPARE',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA','비고':'예비'}},
+  lv11_10:{n:'SPARE',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA','비고':'예비'}},
+  lv11_11:{n:'SPARE',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA','비고':'예비'}},
+  lv11_12:{n:'SPARE',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','비고':'예비'}},
+  lv11_13:{n:'SPARE',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','비고':'예비'}},
+  lv11_14:{n:'SPARE',t:'MCCB (LV1-1)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','비고':'예비'}},
+  // LV1-2
+  acb_lv12:{n:'A.C.B (LV1-2)',t:'기중차단기',s:{'극수':'4P','정격전압':'600V','차단용량':'50kA','정격전류':'1,600A','보호계전기':'W/50, 51, 51G'}},
+  ct_lv12:{n:'C.T (LV1-2)',t:'변류기',s:{'변류비':'1,600/5A','수량':'3개'}},
+  pt_lv12:{n:'P.T (LV1-2)',t:'계기용 변압기',s:{'비율':'380/190V'}},
+  busduct:{n:'BUS DUCT',t:'버스덕트',s:{'규격':'3Ø 4W','정격전류':'1,600A','재질':'AL-AL','공급부하':'AHU-2, AHU-3, PP-3F-CH, OAC-RF-N1'}},
+  lv12_1:{n:'PP-1A',t:'MCCB (LV1-2)',s:{'위치':'지상 1층 VIAL 포장실','극수':'4P','정격':'400AF/300AT','차단용량':'37kA','주부하':'고압증기멸균기 5대 + 충전기 2대 + 캡핑기 등 VIAL 포장 생산설비'}},
+  lv12_2:{n:'PP-1B',t:'MCCB (LV1-2)',s:{'위치':'지상 1층 VIAL 포장실','극수':'4P','정격':'250AF/175AT','차단용량':'37kA','주부하':'클린부스/칭량부스/삼방지게차 등 부수설비'}},
+  lv12_3:{n:'PP-2A',t:'MCCB (LV1-2)',s:{'위치':'지상 2층 원자재보관소 복도','극수':'4P','정격':'630AF/500AT','차단용량':'37kA','주부하':'TP 라인 생산설비 (충전기/멸균기/CIP/혼합탱크/이송기/바이알세척기/캡핑기/ISOLATOR)'}},
+  lv12_4:{n:'PP-2B',t:'MCCB (LV1-2)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA'}},
+  lv12_5:{n:'PP-3A',t:'MCCB (LV1-2)',s:{'극수':'4P','정격':'250AF/150AT','차단용량':'37kA'}},
+  lv12_6:{n:'PP-WATER',t:'MCCB (LV1-2)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA'}},
+  // LV2 feeders (same as before)
+  lv21_1:{n:'OAHU-RF-N1',t:'MCCB (LV2-1)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA'}},lv21_2:{n:'OAHU-RF-N2',t:'MCCB (LV2-1)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA'}},lv21_3:{n:'OAHU-RF-N3',t:'MCCB (LV2-1)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA'}},lv21_4:{n:'PP-1C',t:'MCCB (LV2-3 비상부하 인입)',s:{'위치':'지상 1층 VIAL 포장실','극수':'4P','정격':'630AF/500AT','차단용량':'37kA','전원':'LV 2-3 (비상발전기 연계)','주부하':'동결건조기 2대 + 칠러 2대'}},lv21_5:{n:'SPARE',t:'MCCB (LV2-1)',s:{'극수':'4P','정격':'400AF/350AT','차단용량':'50kA','비고':'예비'}},lv21_6:{n:'SPARE',t:'MCCB (LV2-1)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA','비고':'예비'}},
+  lv22_1:{n:'SPARE',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'400AF/350AT','차단용량':'50kA','비고':'예비'}},lv22_2:{n:'OAC-RF-N2',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'400AF/350AT','차단용량':'50kA'}},lv22_3:{n:'SPARE',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'400AF/300AT','차단용량':'50kA','비고':'예비'}},lv22_4:{n:'터널멸균기-1',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA'}},lv22_5:{n:'터널멸균기-2',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'400AF/400AT','차단용량':'50kA'}},lv22_6:{n:'SPARE',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA','비고':'예비'}},lv22_7:{n:'SPARE',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA','비고':'예비'}},lv22_8:{n:'SPARE',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','비고':'예비'}},lv22_9:{n:'SPARE',t:'MCCB (LV2-2)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','비고':'예비'}},
+  lv23_1:{n:'LE-1A',t:'MCCB (LV2-3)',s:{'극수':'4P','정격':'125AF/75AT','차단용량':'37kA','부하':'비상전등'}},lv23_2:{n:'LE-1B',t:'MCCB (LV2-3)',s:{'극수':'4P','정격':'125AF/75AT','차단용량':'37kA','부하':'비상전등'}},lv23_3:{n:'OAC-RF-E2',t:'MCCB (LV2-3)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA'}},lv23_4:{n:'OAC-RF-E',t:'MCCB (LV2-3)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA'}},lv23_5:{n:'MCC-F',t:'MCCB (LV2-3)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','부하':'소방부하'}},lv23_6:{n:'MCC-E',t:'MCCB (LV2-3)',s:{'극수':'4P','정격':'125AF/100AT','차단용량':'37kA'}},
+  lv24_1:{n:'SPARE',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','비고':'예비'}},lv24_2:{n:'P-EL-D',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/50AT','차단용량':'37kA'}},lv24_3:{n:'AHU-3E',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'250AF/225AT','차단용량':'37kA'}},lv24_4:{n:'OAHU-RF-E',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'400AF/300AT','차단용량':'50kA'}},lv24_5:{n:'SPARE',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/100AT','차단용량':'37kA','비고':'예비'}},lv24_6:{n:'P-EL-A',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/50AT','차단용량':'37kA'}},lv24_7:{n:'P-EL-B',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/50AT','차단용량':'37kA'}},lv24_8:{n:'P-EL-C',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/50AT','차단용량':'37kA'}},lv24_9:{n:'LV-RB',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/50AT','차단용량':'37kA'}},lv24_10:{n:'AHU-2E',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/75AT','차단용량':'37kA'}},lv24_11:{n:'UPS',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'250AF/250AT','차단용량':'37kA'}},lv24_12:{n:'SPARE',t:'MCCB (LV2-4)',s:{'극수':'4P','정격':'125AF/125AT','차단용량':'37kA','비고':'예비'}},
+};
+
+function goTab(id){document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active')});document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('active')});document.getElementById('pg-'+id).classList.add('active');document.querySelector('.tab[data-page="'+id+'"]').classList.add('active');window.scrollTo(0,0)}
+
+// ═══ PNG EXPORT ═══
+function exportPNG(tabId){
+  var btn=document.querySelector('#pg-'+tabId+' .pdf-btn');var origText=btn.innerHTML;btn.disabled=true;btn.textContent='이미지 생성중...';
+  var svgEl=tabId==='main'?document.getElementById('svg'):tabId==='lv1'?document.getElementById('svgLv1'):document.getElementById('svgLv2');
+  if(!svgEl){btn.disabled=false;btn.innerHTML=origText;return}
+  var svgStr=new XMLSerializer().serializeToString(svgEl);
+  [['var(--bus)','#1d4ed8'],['var(--la)','#1d4ed8'],['var(--line)','#94a3b8'],['var(--text)','#1e293b'],['var(--dim)','#64748b'],['var(--green)','#16a34a'],['var(--accent)','#2563eb'],['var(--sym)','#334155'],['var(--bg2)','#ffffff'],['var(--cbg)','#f1f5f9'],['var(--cbdr)','#cbd5e1'],['var(--bus-light)','#dbeafe']].forEach(function(r){while(svgStr.indexOf(r[0])!==-1)svgStr=svgStr.replace(r[0],r[1])});
+  svgStr=svgStr.replace(/class="bus"/g,'stroke="#1d4ed8" stroke-width="3"');svgStr=svgStr.replace(/class="fa"/g,'stroke="#1d4ed8" stroke-width="1.5"');svgStr=svgStr.replace(/class="gl"/g,'stroke="#334155" stroke-width="1.5"');svgStr=svgStr.replace(/class="ng"/g,'');svgStr=svgStr.replace(/class="m"/g,'');
+  if(svgStr.indexOf('xmlns=')===-1)svgStr=svgStr.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"');
+  var vb=svgEl.getAttribute('viewBox').split(' ');var sw=parseFloat(vb[2]),sh=parseFloat(vb[3]);var sc=3;
+  var img=new Image();img.onload=function(){var hH=40,fH=30;var cvs=document.createElement('canvas');cvs.width=sw*sc;cvs.height=sh*sc+hH+fH;var ctx=cvs.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,cvs.width,cvs.height);ctx.fillStyle='#1e293b';ctx.font='bold 14px Segoe UI,sans-serif';ctx.textAlign='left';ctx.fillText('CellArkBio | '+tabId.toUpperCase()+' 계통도',12,24);var now=new Date();var ds=now.getFullYear()+'.'+String(now.getMonth()+1).padStart(2,'0')+'.'+String(now.getDate()).padStart(2,'0');ctx.fillStyle='#64748b';ctx.font='10px Segoe UI,sans-serif';ctx.textAlign='right';ctx.fillText(ds,cvs.width-12,24);ctx.strokeStyle='#1d4ed8';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,hH-2);ctx.lineTo(cvs.width,hH-2);ctx.stroke();ctx.drawImage(img,0,hH,sw*sc,sh*sc);ctx.fillStyle='#94a3b8';ctx.font='9px Segoe UI,sans-serif';ctx.textAlign='center';ctx.fillText('CellArkBio 원주 cGMP 수변전설비',cvs.width/2,cvs.height-10);var a=document.createElement('a');a.download=tabId+'_계통도_'+ds.replace(/\./g,'')+'.png';a.href=cvs.toDataURL('image/png');a.click();btn.disabled=false;btn.innerHTML=origText};
+  img.onerror=function(){var a=document.createElement('a');a.download=tabId+'_계통도.svg';a.href='data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(svgStr)));a.click();btn.disabled=false;btn.innerHTML=origText};
+  img.src='data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(svgStr)));
+}
+
+// ═══ SVG HELPERS ═══
+var NS='http://www.w3.org/2000/svg';
+function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
+function tx(x,y,s,ex){var o={x:x,y:y,'text-anchor':'middle','dominant-baseline':'central'};for(var k in ex)o[k]=ex[k];var t=el('text',o);t.textContent=s;return t}
+function li(x1,y1,x2,y2,c){return el('line',{x1:x1,y1:y1,x2:x2,y2:y2,class:c||'fa'})}
+function cub(g,x,y,w,h,lb){g.appendChild(el('rect',{x:x,y:y,width:w,height:h,rx:8,fill:'var(--cbg)',stroke:'var(--cbdr)','stroke-width':'1','stroke-dasharray':'6 3'}));var tw=lb.length*6.5+16;g.appendChild(el('rect',{x:x+8,y:y-8,width:tw,height:16,rx:4,fill:'var(--cbdr)'}));g.appendChild(tx(x+8+tw/2,y,lb,{fill:'var(--bg2)','font-size':'9px','font-weight':'600'}))}
+function dLBS(g,cx,cy,id){var gr=el('g',{class:'ng'});var r=10;gr.appendChild(el('circle',{cx:cx,cy:cy,r:r,fill:'var(--bg2)',stroke:'var(--green)','stroke-width':'1.5'}));for(var i=-4;i<=4;i+=4)gr.appendChild(el('line',{x1:cx+i-2,y1:cy+4,x2:cx+i+2,y2:cy-4,stroke:'var(--green)','stroke-width':'1.2'}));gr.appendChild(tx(cx+r+6,cy-4,'LBS',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));gr.appendChild(tx(cx+r+6,cy+7,'3P 24kV 630A',{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+r}
+function dLA(g,cx,cy,id){var gr=el('g',{class:'ng'});gr.appendChild(el('path',{d:'M'+cx+' '+(cy-10)+' L'+(cx-6)+' '+(cy-5)+' L'+(cx+6)+' '+cy+' L'+(cx-6)+' '+(cy+5)+' L'+cx+' '+(cy+10),fill:'none',stroke:'var(--accent)','stroke-width':'1.5','stroke-linejoin':'round'}));gr.appendChild(el('line',{x1:cx-6,y1:cy+12,x2:cx+6,y2:cy+12,stroke:'var(--accent)','stroke-width':'1.5'}));gr.appendChild(tx(cx+14,cy-3,'L.A',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));gr.appendChild(tx(cx+14,cy+8,'18kV 2.5kA',{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+12}
+function dVCB(g,cx,cy,id,spec){var gr=el('g',{class:'ng'});var s=12;gr.appendChild(el('rect',{x:cx-s,y:cy,width:s*2,height:s*2,rx:2,fill:'var(--bg2)',stroke:'var(--green)','stroke-width':'1.5'}));gr.appendChild(el('path',{d:'M'+(cx-6)+' '+(cy+s+4)+' Q'+cx+' '+(cy+s-6)+' '+(cx+6)+' '+(cy+s+4),fill:'none',stroke:'var(--green)','stroke-width':'1.5'}));gr.appendChild(tx(cx+s+8,cy+s-4,'V.C.B',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));gr.appendChild(tx(cx+s+8,cy+s+7,spec,{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+s*2}
+function dCT(g,cx,cy,id,spec){var gr=el('g',{class:'ng'});var r=9;gr.appendChild(el('circle',{cx:cx,cy:cy,r:r,fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1.5'}));gr.appendChild(el('circle',{cx:cx,cy:cy,r:r-3,fill:'none',stroke:'var(--sym)','stroke-width':'1'}));gr.appendChild(tx(cx+r+8,cy-4,'C.T',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));gr.appendChild(tx(cx+r+8,cy+7,spec,{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+r}
+function dMOF(g,cx,cy,id){var gr=el('g',{class:'ng'});var r=10;gr.appendChild(el('circle',{cx:cx,cy:cy,r:r,fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1.5'}));gr.appendChild(tx(cx,cy,'M',{fill:'var(--text)','font-size':'9px','font-weight':'700'}));gr.appendChild(tx(cx+r+8,cy-4,'M.O.F',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));gr.appendChild(tx(cx+r+8,cy+7,'13.2kV/110V, 150/5A',{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+r}
+function dPF(g,cx,cy,id,spec){var gr=el('g',{class:'ng'});var w=16,h=8;gr.appendChild(el('rect',{x:cx-w/2,y:cy-h/2,width:w,height:h,rx:3,fill:'none',stroke:'var(--sym)','stroke-width':'1.5'}));gr.appendChild(el('line',{x1:cx-w/2+3,y1:cy,x2:cx+w/2-3,y2:cy,stroke:'var(--sym)','stroke-width':'1'}));gr.appendChild(tx(cx+w/2+6,cy-4,'P.F',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));gr.appendChild(tx(cx+w/2+6,cy+7,spec,{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+h/2}
+function dPT(g,cx,cy,id){var gr=el('g',{class:'ng'});var r=8;gr.appendChild(el('circle',{cx:cx,cy:cy,r:r,fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1.5'}));gr.appendChild(tx(cx,cy,'P',{fill:'var(--text)','font-size':'8px','font-weight':'700'}));gr.appendChild(tx(cx+r+6,cy,'PT',{'text-anchor':'start',fill:'var(--text)','font-size':'8px','font-weight':'600'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+r}
+function dACB(g,cx,cy,id,label,spec){var gr=el('g',{class:'ng'});var w=20,h=12;gr.appendChild(el('rect',{x:cx-w/2,y:cy-h/2,width:w,height:h,rx:2,fill:'none',stroke:'var(--green)','stroke-width':'1.5'}));gr.appendChild(el('line',{x1:cx-w/2+3,y1:cy-h/2+3,x2:cx+w/2-3,y2:cy+h/2-3,stroke:'var(--green)','stroke-width':'1'}));gr.appendChild(el('line',{x1:cx+w/2-3,y1:cy-h/2+3,x2:cx-w/2+3,y2:cy+h/2-3,stroke:'var(--green)','stroke-width':'1'}));gr.appendChild(tx(cx+w/2+6,cy-4,label,{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));gr.appendChild(tx(cx+w/2+6,cy+7,spec,{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+h/2}
+function dTR(g,cx,cy,label,sub,id){var gr=el('g',{class:'ng'});var r=16;
+  var pOff=14; // 1차측 원 중심 (위쪽 offset)
+  var sOff=14; // 2차측 원 중심 (아래쪽 offset)
+  // 1차측 원 (위쪽) - 위치를 cy에서 14px 위로
+  gr.appendChild(el('circle',{cx:cx,cy:cy-pOff,r:r,fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1.8'}));
+  // 2차측 원 (아래쪽) - 위치를 cy에서 14px 아래로
+  gr.appendChild(el('circle',{cx:cx,cy:cy+sOff,r:r,fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1.8'}));
+
+  // ── 1차측 (위쪽 원 안): Δ 삼각형 기호 ──
+  var pCy=cy-pOff;
+  gr.appendChild(el('polygon',{
+    points:(cx-6)+','+(pCy+4)+' '+(cx+6)+','+(pCy+4)+' '+cx+','+(pCy-5),
+    fill:'none',
+    stroke:'var(--accent)',
+    'stroke-width':'1.6',
+    'stroke-linejoin':'round'
+  }));
+
+  // ── 2차측 (아래쪽 원 안): Y 성형결선 기호 ──
+  var sCy=cy+sOff;
+  // Y 위쪽 두 가지 (V자)
+  gr.appendChild(el('line',{x1:cx-6,y1:sCy-4,x2:cx,y2:sCy+1,stroke:'var(--accent)','stroke-width':'1.6','stroke-linecap':'round'}));
+  gr.appendChild(el('line',{x1:cx+6,y1:sCy-4,x2:cx,y2:sCy+1,stroke:'var(--accent)','stroke-width':'1.6','stroke-linecap':'round'}));
+  // Y 아래쪽 줄기
+  gr.appendChild(el('line',{x1:cx,y1:sCy+1,x2:cx,y2:sCy+6,stroke:'var(--accent)','stroke-width':'1.6','stroke-linecap':'round'}));
+  // 중성점(N) - 작은 점
+  gr.appendChild(el('circle',{cx:cx,cy:sCy+6,r:1.4,fill:'var(--accent)'}));
+
+  // Input dot (top)
+  gr.appendChild(el('circle',{cx:cx,cy:cy-pOff-r,r:2,fill:'var(--sym)'}));
+  // Output dot (bottom)
+  gr.appendChild(el('circle',{cx:cx,cy:cy+sOff+r,r:2,fill:'var(--sym)'}));
+
+  // Labels right
+  gr.appendChild(tx(cx+r+8,cy-pOff,label,{'text-anchor':'start',fill:'var(--accent)','font-size':'9px','font-weight':'700'}));
+  gr.appendChild(tx(cx+r+8,cy+sOff,sub,{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));
+
+  // Δ-Y 결선 라벨 (왼쪽)
+  gr.appendChild(tx(cx-r-6,cy-pOff,'Δ',{'text-anchor':'middle',fill:'var(--dim)','font-size':'9px','font-weight':'700'}));
+  gr.appendChild(tx(cx-r-6,cy+sOff,'Y',{'text-anchor':'middle',fill:'var(--dim)','font-size':'9px','font-weight':'700'}));
+
+  gr.onclick=function(){sd(id)};g.appendChild(gr);return cy+sOff+r+10}
+
+// ═══ Vertical Bus Section (reusable for LV detail) ═══
+function drawVBus(gp,startY,feeders,cubLabel){
+  var busX=32,rowH=52,boxL=busX+24,boxW=90,boxH=40,cubPad=20;
+  var cubH=feeders.length*rowH+cubPad+16;
+  cub(gp,10,startY,360,cubH,cubLabel);
+  var busTop=startY+18,busBot=startY+cubH-8;
+  gp.appendChild(el('line',{x1:busX,y1:busTop,x2:busX,y2:busBot,stroke:'var(--bus)','stroke-width':'4'}));
+  gp.appendChild(tx(busX,busTop-6,'380V',{fill:'var(--accent)','font-size':'7px','font-weight':'600'}));
+  feeders.forEach(function(f,i){
+    var cy=busTop+12+i*rowH;var gr=el('g',{class:'ng'});var col=f.spare?'var(--dim)':'var(--accent)';var gc=f.spare?'var(--dim)':'var(--green)';
+    gp.appendChild(li(busX,cy,boxL,cy));
+    gr.appendChild(el('rect',{x:boxL,y:cy-boxH/2,width:boxW,height:boxH,rx:5,fill:'var(--bg2)',stroke:col,'stroke-width':'1'}));
+    var sx=boxL+18;
+    gr.appendChild(el('line',{x1:sx,y1:cy-boxH/2+3,x2:sx,y2:cy-8,stroke:gc,'stroke-width':'1.2'}));
+    gr.appendChild(el('line',{x1:sx,y1:cy-8,x2:sx+5,y2:cy+2,stroke:gc,'stroke-width':'1.5'}));
+    gr.appendChild(el('circle',{cx:sx,cy:cy+4,r:2,fill:gc}));
+    gr.appendChild(el('line',{x1:sx,y1:cy+6,x2:sx,y2:cy+boxH/2-3,stroke:gc,'stroke-width':'1.2'}));
+    gr.appendChild(el('path',{d:'M'+(sx-5)+' '+(cy-2)+' Q'+(sx-8)+' '+(cy+2)+' '+(sx-5)+' '+(cy+6),fill:'none',stroke:gc,'stroke-width':'.8'}));
+    gr.appendChild(tx(boxL+58,cy-6,f.spec,{fill:'var(--text)','font-size':'7.5px','font-weight':'500'}));
+    gr.appendChild(tx(boxL+58,cy+6,f.ka,{fill:'var(--dim)','font-size':'7px'}));
+    var lx=boxL+boxW+10;
+    gr.appendChild(tx(lx,cy-5,(i+1)+'. '+f.label,{'text-anchor':'start',fill:f.spare?'var(--dim)':'var(--text)','font-size':'9px','font-weight':'600'}));
+    gr.appendChild(tx(lx,cy+8,'4P | '+f.spec+' | '+f.ka,{'text-anchor':'start',fill:'var(--dim)','font-size':'7px'}));
+    gr.onclick=function(){sd(f.id)};gp.appendChild(gr);
+  });
+  return startY+cubH;
+}
+
+// ═══ BUILD MAIN ═══
+function buildMain(){
+  var svg=document.getElementById('svg');svg.innerHTML='';var g=el('g',{});svg.appendChild(g);var y=24,CX=190;
+  var ig=el('g',{class:'ng'});ig.appendChild(el('line',{x1:CX-20,y1:y,x2:CX+20,y2:y,stroke:'var(--bus)','stroke-width':'3'}));ig.appendChild(el('line',{x1:CX-14,y1:y+5,x2:CX+14,y2:y+5,stroke:'var(--bus)','stroke-width':'2'}));ig.appendChild(el('line',{x1:CX-8,y1:y+10,x2:CX+8,y2:y+10,stroke:'var(--bus)','stroke-width':'1.5'}));ig.appendChild(tx(CX+30,y+2,'KEPCO 22.9kV-Y',{'text-anchor':'start',fill:'var(--accent)','font-size':'10px','font-weight':'700'}));ig.appendChild(tx(CX+30,y+12,'3상 4선',{'text-anchor':'start',fill:'var(--dim)','font-size':'7.5px'}));ig.onclick=function(){sd('incoming')};g.appendChild(ig);
+  y+=16;g.appendChild(li(CX,y,CX,y+12));y+=12;
+  // ── PAD S/W (한전 측) ──
+  var padG=el('g',{class:'ng'});
+  padG.appendChild(el('rect',{x:CX-30,y:y,width:60,height:20,rx:3,fill:'#fef3c7',stroke:'#d97706','stroke-width':'1.5'}));
+  padG.appendChild(tx(CX,y+10,'PAD S/W',{fill:'#92400e','font-size':'9px','font-weight':'700'}));
+  padG.onclick=function(){sd('pad_sw')};g.appendChild(padG);
+  y+=20;
+
+  // Cable from PAD S/W to C.H
+  g.appendChild(li(CX,y,CX,y+22));
+  // Cable label
+  g.appendChild(tx(CX+10,y+8,'한전 22.9kV-Y',{'text-anchor':'start',fill:'var(--dim)','font-size':'7px'}));
+  g.appendChild(tx(CX+10,y+16,'FR-CNCO-W 60sq',{'text-anchor':'start',fill:'var(--dim)','font-size':'6.5px'}));
+  y+=22;
+
+  // C.H (Cable Head)
+  var chG=el('g',{class:'ng'});
+  // Triangle pointing down (cable head symbol)
+  chG.appendChild(el('polygon',{points:(CX-7)+','+y+' '+(CX+7)+','+y+' '+CX+','+(y+10),fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1.5'}));
+  chG.appendChild(tx(CX+12,y+5,'C.H',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));
+  chG.appendChild(tx(CX+12,y+14,'케이블헤드',{'text-anchor':'start',fill:'var(--dim)','font-size':'7px'}));
+  chG.onclick=function(){sd('ch')};g.appendChild(chG);
+  y+=14;
+
+  // Line to V.D
+  g.appendChild(li(CX,y,CX,y+10));y+=10;
+
+  // V.D (Voltage Detector) - circle with VD inside
+  var vdG=el('g',{class:'ng'});
+  vdG.appendChild(el('circle',{cx:CX,cy:y+6,r:8,fill:'var(--bg2)',stroke:'#d97706','stroke-width':'1.5'}));
+  vdG.appendChild(tx(CX,y+6,'VD',{fill:'#d97706','font-size':'8px','font-weight':'700'}));
+  vdG.appendChild(tx(CX+14,y+2,'V.D',{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));
+  vdG.appendChild(tx(CX+14,y+11,'전압표시기',{'text-anchor':'start',fill:'var(--dim)','font-size':'7px'}));
+  vdG.onclick=function(){sd('vd')};g.appendChild(vdG);
+  y+=14;
+
+  // Line down to SHV1
+  g.appendChild(li(CX,y,CX,y+12));y+=12;
+
+  // SHV1 cubicle
+  var s1=y;cub(g,30,s1,320,90,'SHV1');y+=18;
+  y=dLBS(g,CX,y+10,'lbs')+6;
+  g.appendChild(li(CX,y,CX,y+12));y+=12;
+  g.appendChild(li(CX,y,CX+70,y));
+  dLA(g,CX+70,y+16,'la');
+  // Ground for L.A (small ground symbol)
+  g.appendChild(el('line',{x1:CX+70,y1:y+36,x2:CX+70,y2:y+44,stroke:'var(--sym)','stroke-width':'1'}));
+  g.appendChild(el('line',{x1:CX+62,y1:y+44,x2:CX+78,y2:y+44,stroke:'var(--sym)','stroke-width':'1.5'}));
+  g.appendChild(el('line',{x1:CX+65,y1:y+47,x2:CX+75,y2:y+47,stroke:'var(--sym)','stroke-width':'1'}));
+  g.appendChild(el('line',{x1:CX+68,y1:y+50,x2:CX+72,y2:y+50,stroke:'var(--sym)','stroke-width':'.8'}));
+  g.appendChild(tx(CX+82,y+47,'F-GV 120SQ',{'text-anchor':'start',fill:'var(--dim)','font-size':'6.5px'}));
+  // Vertical bus continues down from LBS to next cubicle (no horizontal bus)
+  g.appendChild(li(CX,y,CX,s1+90));
+  g.appendChild(tx(CX+8,(y+s1+90)/2,'BUS 6t×50',{'text-anchor':'start',fill:'var(--accent)','font-size':'6.5px','font-weight':'600'}));
+  y=s1+90+6;
+  g.appendChild(li(CX,y-6,CX,y+12));y+=12;
+
+  // ═══ SHV2,3 with detailed digital relay ═══
+  var s23=y;
+  var s23H=130;
+  cub(g,30,s23,320,s23H,'SHV2,3');
+  y+=18;
+
+  // V.C.B with detail label
+  y=dVCB(g,CX,y,'vcb1','24kV 630A 520MVA(12.5kA)')+8;
+  g.appendChild(li(CX,y,CX,y+10));y+=10;
+
+  // C.T × 3
+  y=dCT(g,CX,y,'ct1','150/5A × 3')+8;
+
+  g.appendChild(li(CX,y,CX,y+18));y+=18;
+
+  g.appendChild(li(CX,y,CX,y+18));y+=18;
+
+  // M.O.F (라벨이 오른쪽으로 "M.O.F 13.2kV/110V, 150/5A" 표시됨)
+  y=dMOF(g,CX,y,'mof')+8;
+  var mofCy=y-18; // MOF 중심 Y
+
+  // ── DM·Var (왼쪽 배치 - 전자식 한전지급) ──
+  var dmG=el('g',{class:'ng'});
+  // Horizontal branch from MOF to DM/Var (왼쪽)
+  g.appendChild(el('line',{x1:CX-10,y1:mofCy,x2:CX-30,y2:mofCy,stroke:'var(--sym)','stroke-width':'1'}));
+  // DM
+  dmG.appendChild(el('circle',{cx:CX-40,cy:mofCy,r:8,fill:'var(--bg2)',stroke:'#d97706','stroke-width':'1.2'}));
+  dmG.appendChild(tx(CX-40,mofCy,'DM',{fill:'#92400e','font-size':'7px','font-weight':'700'}));
+  // Connect DM ↔ Var
+  dmG.appendChild(el('line',{x1:CX-48,y1:mofCy,x2:CX-60,y2:mofCy,stroke:'#d97706','stroke-width':'1'}));
+  // Var
+  dmG.appendChild(el('circle',{cx:CX-68,cy:mofCy,r:8,fill:'var(--bg2)',stroke:'#d97706','stroke-width':'1.2'}));
+  dmG.appendChild(tx(CX-68,mofCy,'Var',{fill:'#92400e','font-size':'6.5px','font-weight':'700'}));
+  // Label below
+  dmG.appendChild(tx(CX-54,mofCy+15,'전자식 한전지급',{fill:'#92400e','font-size':'6.5px','font-weight':'600'}));
+  dmG.onclick=function(){sd('dm_var')};g.appendChild(dmG);
+
+  // ── Ground for MOF (오른쪽, MOF 라벨보다 더 오른쪽에 배치) ──
+  // MOF 라벨 "M.O.F 13.2kV/110V, 150/5A"가 CX+18부터 시작해서 ~CX+130까지 차지
+  // 접지 표시는 그 아래 또는 더 멀리 배치
+  // MOF 아래쪽에 별도 분기로 접지 그리기
+  var grY=mofCy+22; // MOF 라벨 아래쪽
+  g.appendChild(el('line',{x1:CX,y1:grY,x2:CX+20,y2:grY,stroke:'var(--sym)','stroke-width':'1'}));
+  // 접지 심볼
+  g.appendChild(el('line',{x1:CX+24,y1:grY,x2:CX+38,y2:grY,stroke:'var(--sym)','stroke-width':'1.5'}));
+  g.appendChild(el('line',{x1:CX+27,y1:grY+3,x2:CX+35,y2:grY+3,stroke:'var(--sym)','stroke-width':'1'}));
+  g.appendChild(el('line',{x1:CX+30,y1:grY+6,x2:CX+32,y2:grY+6,stroke:'var(--sym)','stroke-width':'.8'}));
+  g.appendChild(tx(CX+44,grY,'E',{'text-anchor':'start',fill:'var(--dim)','font-size':'7px','font-weight':'600'}));
+
+  // ── BUS BAR: MOF 출력 → SHV2,3 하단 → SHV4,5 입구까지 연속 연결 ──
+  g.appendChild(li(CX,mofCy+10,CX,s23+s23H+12));
+
+  y=s23+s23H+12;
+
+  // ═══ SHV4,5 with detailed PF/PT, VCB, CT/CTT, Digital Relay, SA, Ground ═══
+  var s45=y;
+  var s45H=260;
+  cub(g,30,s45,320,s45H,'SHV4,5');
+  y+=18;
+
+  // ── BUS BAR 6t×50 상단 표시 ──
+  g.appendChild(tx(CX+8,y-4,'BUS BAR 6t×50',{'text-anchor':'start',fill:'var(--accent)','font-size':'6.5px','font-weight':'600'}));
+
+  // 큐비클 입구에서 PF/PT 분기점까지 BUS BAR 그리기
+  var pfBoxY=y+8;
+  var pfBoxH=44;
+  // 메인 수직 BUS BAR (큐비클 입구 → PF/PT 분기점)
+  g.appendChild(el('line',{x1:CX,y1:s45,x2:CX,y2:pfBoxY+pfBoxH/2,stroke:'var(--bus)','stroke-width':'1.5'}));
+
+  // 메인 BUS BAR에서 오른쪽으로 가지 (수평선) → PF/PT 박스
+  g.appendChild(el('line',{x1:CX,y1:pfBoxY+pfBoxH/2,x2:CX+30,y2:pfBoxY+pfBoxH/2,stroke:'var(--bus)','stroke-width':'1.5'}));
+
+  // P.F + P.T 일체형 박스 (청록색 점선 박스)
+  var pfPtBox=el('g',{class:'ng'});
+  pfPtBox.appendChild(el('rect',{x:CX+30,y:pfBoxY,width:120,height:pfBoxH,rx:4,fill:'none',stroke:'#0891b2','stroke-width':'1.2','stroke-dasharray':'4 2'}));
+  // P.F 심볼 (왼쪽 - 퓨즈 모양)
+  var pfX=CX+50;
+  pfPtBox.appendChild(el('line',{x1:pfX,y1:pfBoxY+8,x2:pfX,y2:pfBoxY+pfBoxH-8,stroke:'var(--sym)','stroke-width':'1'}));
+  pfPtBox.appendChild(el('rect',{x:pfX-3,y:pfBoxY+pfBoxH/2-6,width:6,height:12,fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1'}));
+  pfPtBox.appendChild(tx(pfX,pfBoxY-3,'P.F-3EA',{fill:'#0e7490','font-size':'6.5px','font-weight':'700'}));
+  pfPtBox.appendChild(tx(pfX,pfBoxY+pfBoxH+8,'24kV F:1A',{fill:'#0891b2','font-size':'5.5px'}));
+  pfPtBox.appendChild(tx(pfX,pfBoxY+pfBoxH+14,'(한류형)',{fill:'#0891b2','font-size':'5.5px'}));
+
+  // P.F → P.T 연결선 (박스 내부 가로)
+  pfPtBox.appendChild(el('line',{x1:pfX+5,y1:pfBoxY+pfBoxH/2,x2:CX+100,y2:pfBoxY+pfBoxH/2,stroke:'var(--sym)','stroke-width':'1'}));
+
+  // P.T 심볼 (오른쪽 - 변압기 권선)
+  var ptX=CX+105;
+  pfPtBox.appendChild(el('path',{d:'M '+ptX+' '+(pfBoxY+pfBoxH/2-8)+' Q '+(ptX+5)+' '+(pfBoxY+pfBoxH/2-5)+' '+ptX+' '+(pfBoxY+pfBoxH/2-2)+' Q '+(ptX-5)+' '+(pfBoxY+pfBoxH/2+1)+' '+ptX+' '+(pfBoxY+pfBoxH/2+4)+' Q '+(ptX+5)+' '+(pfBoxY+pfBoxH/2+7)+' '+ptX+' '+(pfBoxY+pfBoxH/2+10),fill:'none',stroke:'#dc2626','stroke-width':'1.2'}));
+  pfPtBox.appendChild(tx(ptX,pfBoxY-3,'P.T',{fill:'#0e7490','font-size':'6.5px','font-weight':'700'}));
+  pfPtBox.appendChild(tx(ptX+8,pfBoxY+pfBoxH+8,'13.2kV/110V',{'text-anchor':'middle',fill:'#0891b2','font-size':'5.5px'}));
+
+  // 일체형 라벨 (박스 안 오른쪽 상단)
+  pfPtBox.appendChild(tx(CX+140,pfBoxY+8,'일체형',{'text-anchor':'end',fill:'#0e7490','font-size':'6.5px','font-style':'italic','font-weight':'600'}));
+  pfPtBox.onclick=function(){sd('pf1')};g.appendChild(pfPtBox);
+
+  // P.T 출력 → F(퓨즈) → PTT (박스 오른쪽으로 더 가지)
+  var pttY=pfBoxY+pfBoxH/2;
+  g.appendChild(el('line',{x1:CX+150,y1:pttY,x2:CX+162,y2:pttY,stroke:'var(--sym)','stroke-width':'1'}));
+  // F (퓨즈)
+  g.appendChild(el('rect',{x:CX+162,y:pttY-4,width:10,height:8,rx:1,fill:'#fbcfe8',stroke:'#db2777','stroke-width':'1'}));
+  g.appendChild(tx(CX+167,pttY,'F',{fill:'#831843','font-size':'6px','font-weight':'700'}));
+  // PTT
+  var pttG=el('g',{class:'ng'});
+  pttG.appendChild(el('line',{x1:CX+172,y1:pttY,x2:CX+180,y2:pttY,stroke:'var(--sym)','stroke-width':'1'}));
+  pttG.appendChild(tx(CX+184,pttY,'PTT',{'text-anchor':'start',fill:'var(--text)','font-size':'6.5px','font-weight':'700'}));
+  pttG.onclick=function(){sd('ptt')};g.appendChild(pttG);
+
+  // 메인 BUS BAR 계속 아래로 (P.F/P.T 박스 통과)
+  y=pfBoxY+pfBoxH+16;
+  g.appendChild(li(CX,pfBoxY+pfBoxH/2,CX,y));
+
+  // ── V.C.B ──
+  y=dVCB(g,CX,y,'vcb2','24kV 630A 520MVA(12.5kA)')+8;
+  g.appendChild(li(CX,y,CX,y+10));y+=10;
+
+  // ── C.T × 3 + CTT ──
+  y=dCT(g,CX,y,'ct1','150/5A × 3')+6;
+  var cttY=y+2;
+  g.appendChild(el('line',{x1:CX,y1:cttY,x2:CX+50,y2:cttY,stroke:'var(--sym)','stroke-width':'1'}));
+  var cttG=el('g',{class:'ng'});
+  cttG.appendChild(el('rect',{x:CX+50,y:cttY-5,width:24,height:10,rx:2,fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1'}));
+  cttG.appendChild(tx(CX+62,cttY,'CTT',{fill:'var(--text)','font-size':'7px','font-weight':'600'}));
+  cttG.onclick=function(){sd('ctt')};g.appendChild(cttG);
+
+  // ── Digital Relay box (오른쪽) ──
+  var drG=el('g',{class:'ng'});
+  var drX=CX+82,drY=cttY-30,drW=80,drH=54;
+  drG.appendChild(el('rect',{x:drX,y:drY,width:drW,height:drH,rx:4,fill:'#dcfce7',stroke:'var(--green)','stroke-width':'1.2'}));
+  drG.appendChild(tx(drX+drW/2,drY+8,'디지털 계전기',{fill:'#166534','font-size':'7.5px','font-weight':'700'}));
+  drG.appendChild(el('line',{x1:drX+5,y1:drY+13,x2:drX+drW-5,y2:drY+13,stroke:'var(--green)','stroke-width':'.5'}));
+  drG.appendChild(tx(drX+drW/4,drY+20,'계측',{fill:'#166534','font-size':'6.5px','font-weight':'600'}));
+  drG.appendChild(tx(drX+drW*3/4,drY+20,'보호',{fill:'#166534','font-size':'6.5px','font-weight':'600'}));
+  drG.appendChild(tx(drX+drW/4,drY+27,'A·V·kW',{fill:'#166534','font-size':'5.5px'}));
+  drG.appendChild(tx(drX+drW/4,drY+33,'kWh·F',{fill:'#166534','font-size':'5.5px'}));
+  drG.appendChild(tx(drX+drW/4,drY+39,'VAR·PF',{fill:'#166534','font-size':'5.5px'}));
+  drG.appendChild(tx(drX+drW*3/4,drY+27,'OCR·OCGR',{fill:'#166534','font-size':'5.5px'}));
+  drG.appendChild(tx(drX+drW*3/4,drY+33,'UVR·OVR',{fill:'#166534','font-size':'5.5px'}));
+  drG.appendChild(tx(drX+drW*3/4,drY+39,'POR',{fill:'#166534','font-size':'5.5px'}));
+  drG.onclick=function(){sd('dgr')};g.appendChild(drG);
+
+  // CTT → 디지털 계전기 (점선)
+  g.appendChild(el('line',{x1:CX+74,y1:cttY,x2:drX,y2:cttY,stroke:'var(--sym)','stroke-width':'.8','stroke-dasharray':'2 2'}));
+
+  g.appendChild(li(CX,y+6,CX,y+22));y+=22;
+
+  // ── S.A × 3 (서지어레스터, 왼쪽 분기) + 접지 ──
+  g.appendChild(el('line',{x1:CX,y1:y,x2:CX-50,y2:y,stroke:'var(--sym)','stroke-width':'1'}));
+  var saG=el('g',{class:'ng'});
+  saG.appendChild(el('polygon',{points:(CX-65)+','+(y-4)+' '+(CX-55)+','+(y-4)+' '+(CX-60)+','+(y+4),fill:'var(--bg2)',stroke:'var(--sym)','stroke-width':'1'}));
+  saG.appendChild(tx(CX-60,y-8,'S.A×3',{fill:'var(--text)','font-size':'6.5px','font-weight':'600'}));
+  saG.appendChild(tx(CX-60,y+14,'18kV',{fill:'var(--dim)','font-size':'6px'}));
+  saG.onclick=function(){sd('sa45')};g.appendChild(saG);
+  g.appendChild(el('line',{x1:CX-60,y1:y+5,x2:CX-60,y2:y+22,stroke:'var(--sym)','stroke-width':'1'}));
+  g.appendChild(el('line',{x1:CX-90,y1:y+22,x2:CX-60,y2:y+22,stroke:'var(--sym)','stroke-width':'1'}));
+  g.appendChild(el('line',{x1:CX-100,y1:y+22,x2:CX-86,y2:y+22,stroke:'var(--sym)','stroke-width':'1.5'}));
+  g.appendChild(el('line',{x1:CX-97,y1:y+25,x2:CX-89,y2:y+25,stroke:'var(--sym)','stroke-width':'1'}));
+  g.appendChild(el('line',{x1:CX-94,y1:y+28,x2:CX-92,y2:y+28,stroke:'var(--sym)','stroke-width':'.8'}));
+  g.appendChild(tx(CX-110,y+22,'E',{'text-anchor':'end',fill:'var(--dim)','font-size':'7px','font-weight':'600'}));
+  g.appendChild(tx(CX-110,y+30,'F-GV 120SQ',{'text-anchor':'end',fill:'var(--dim)','font-size':'6px'}));
+
+  // BUS BAR 하단 표시
+  g.appendChild(tx(CX+8,s45+s45H-4,'BUS BAR 6t×50',{'text-anchor':'start',fill:'var(--accent)','font-size':'6.5px','font-weight':'600'}));
+
+  // SHV4,5 큐비클 하단 → 22.9kV BUS
+  g.appendChild(li(CX,y,CX,s45+s45H));
+  y=s45+s45H;
+  g.appendChild(li(CX,y,CX,y+18));
+  y+=18;
+  var bY=y;g.appendChild(el('line',{x1:50,y1:bY,x2:330,y2:bY,class:'bus'}));g.appendChild(tx(348,bY,'22.9kV',{'text-anchor':'start',fill:'var(--accent)','font-size':'8px','font-weight':'600'}));var t1x=110,t2x=270;g.appendChild(li(t1x,bY,t1x,bY+20));g.appendChild(li(t2x,bY,t2x,bY+20));y=bY+20;
+  var tp=y-4;cub(g,16,tp,164,125,'TR1');cub(g,200,tp,164,125,'TR2');var yt=tp+16;dPF(g,t1x,yt+4,'pf_t1','3P 25.8kV 200AF 65A');dPF(g,t2x,yt+4,'pf_t2','3P 25.8kV 200AF 65A');yt+=18;g.appendChild(li(t1x,yt,t1x,yt+10));g.appendChild(li(t2x,yt,t2x,yt+10));yt+=10;var tb1=dTR(g,t1x,yt+18,'TR-1 2,000kVA','MOLD 3상','tr1');var tb2=dTR(g,t2x,yt+18,'TR-2 2,000kVA','MOLD 3상','tr2');y=Math.max(tb1,tb2)+8;g.appendChild(li(t1x,y,t1x,tp+131));g.appendChild(li(t2x,y,t2x,tp+131));y=tp+131;g.appendChild(li(t1x,y,t1x,y+14));g.appendChild(li(t2x,y,t2x,y+14));y+=14;
+  var lv=y-4,lvH=125;cub(g,16,lv,164,lvH,'LV1');cub(g,200,lv,164,lvH,'LV2');
+  var l1=lv+16;l1=dPT(g,t1x,l1,'pt1')+8;g.appendChild(li(t1x,l1,t1x,l1+8));l1+=8;var a1y=l1+6;l1=dACB(g,t1x,a1y,'acb1','ACB-1','4P 600V 3,200A')+8;g.appendChild(li(t1x,l1,t1x,l1+8));l1+=8;l1=dCT(g,t1x,l1,'ct_l1','4,000/5A')+6;
+  var l2=lv+16;l2=dPT(g,t2x,l2,'pt2')+8;g.appendChild(li(t2x,l2,t2x,l2+8));l2+=8;var a2y=l2+6;l2=dACB(g,t2x,a2y,'acb2','ACB-2','4P 600V 3,200A')+8;g.appendChild(li(t2x,l2,t2x,l2+8));l2+=8;l2=dCT(g,t2x,l2,'ct_l2','4,000/5A')+6;
+  // CT 출력에서 큐비클 하단(BUS BAR)까지 연속 BUS BAR 선
+  y=lv+lvH+8;
+  g.appendChild(li(t1x,l1,t1x,y));
+  g.appendChild(li(t2x,l2,t2x,y));
+  var b2=y;
+  // ── LV1 / LV2 380V BUS BAR ──
+  g.appendChild(el('line',{x1:30,y1:b2,x2:178,y2:b2,class:'bus'}));
+  g.appendChild(el('line',{x1:202,y1:b2,x2:350,y2:b2,class:'bus'}));
+  g.appendChild(tx(104,b2-8,'380V',{fill:'var(--accent)','font-size':'7.5px','font-weight':'600'}));
+  g.appendChild(tx(276,b2-8,'380V',{fill:'var(--accent)','font-size':'7.5px','font-weight':'600'}));
+
+  // ── TIE ACB (LV1 BUS BAR ↔ LV2 BUS BAR 모선 연결) ──
+  // LV1 BUS 끝(178)과 LV2 BUS 시작(202) 사이의 갭에 TIE ACB 배치
+  // 점선으로 양쪽 BUS BAR 연결 표시 (평상시 OFF, 비상시 투입)
+  g.appendChild(el('line',{x1:178,y1:b2,x2:190,y2:b2,stroke:'#16a34a','stroke-width':'1.5','stroke-dasharray':'3 2'}));
+  g.appendChild(el('line',{x1:190,y1:b2,x2:202,y2:b2,stroke:'#16a34a','stroke-width':'1.5','stroke-dasharray':'3 2'}));
+  var tg=el('g',{class:'ng'});
+  tg.appendChild(el('rect',{x:CX-10,y:b2-7,width:20,height:14,rx:2,fill:'var(--bg2)',stroke:'#16a34a','stroke-width':'1.5'}));
+  // ACB 심볼 (×)
+  tg.appendChild(el('line',{x1:CX-6,y1:b2-4,x2:CX+6,y2:b2+4,stroke:'#16a34a','stroke-width':'1.2'}));
+  tg.appendChild(el('line',{x1:CX+6,y1:b2-4,x2:CX-6,y2:b2+4,stroke:'#16a34a','stroke-width':'1.2'}));
+  tg.appendChild(tx(CX,b2-20,'TIE ACB',{fill:'#16a34a','font-size':'7.5px','font-weight':'700'}));
+  tg.appendChild(tx(CX,b2-12,'4P 3,200A',{fill:'#15803d','font-size':'6.5px','font-weight':'600'}));
+  tg.onclick=function(){sd('tie')};g.appendChild(tg);
+
+
+  [{x:42,lb:'LV1-1'},{x:98,lb:'LV1-2'},{x:154,lb:'LV1-3',c:'#f59e0b'}].forEach(function(s){g.appendChild(li(s.x,b2,s.x,b2+14));var sg=el('g',{class:'ng'});var col=s.c||'#2563eb';sg.appendChild(el('rect',{x:s.x-22,y:b2+14,width:44,height:22,rx:4,fill:'var(--bg2)',stroke:col,'stroke-width':'1'}));sg.appendChild(tx(s.x,b2+25,s.lb,{fill:col,'font-size':'7.5px','font-weight':'600'}));sg.onclick=function(){goTab('lv1')};g.appendChild(sg)});
+  [{x:218,lb:'LV2-1'},{x:258,lb:'LV2-2'},{x:298,lb:'LV2-3',c:'#16a34a'},{x:338,lb:'LV2-4',c:'#16a34a'}].forEach(function(s){g.appendChild(li(s.x,b2,s.x,b2+14));var sg=el('g',{class:'ng'});var col=s.c||'#2563eb';sg.appendChild(el('rect',{x:s.x-18,y:b2+14,width:36,height:22,rx:4,fill:'var(--bg2)',stroke:col,'stroke-width':'1'}));sg.appendChild(tx(s.x,b2+25,s.lb,{fill:col,'font-size':'7px','font-weight':'600'}));sg.onclick=function(){goTab('lv2')};g.appendChild(sg)});
+
+  // ── 비상발전기 (EMG) + 발전기 ACB → LV2-3, LV2-4 비상 연계 ──
+  var genY=b2+50; // LV2-3/2-4 박스 아래쪽
+  // LV2-3, LV2-4 박스 하단(b2+36)에서 발전기 ACB 연결 가로 BUS BAR (점선)
+  // LV2-3 박스 아래로 짧은 선
+  g.appendChild(el('line',{x1:298,y1:b2+36,x2:298,y2:genY,stroke:'#16a34a','stroke-width':'1.2','stroke-dasharray':'3 2'}));
+  // LV2-4 박스 아래로 짧은 선
+  g.appendChild(el('line',{x1:338,y1:b2+36,x2:338,y2:genY,stroke:'#16a34a','stroke-width':'1.2','stroke-dasharray':'3 2'}));
+  // 비상 BUS BAR (LV2-3 - LV2-4 사이 연결, 점선)
+  g.appendChild(el('line',{x1:298,y1:genY,x2:338,y2:genY,stroke:'#16a34a','stroke-width':'1.5','stroke-dasharray':'3 2'}));
+  g.appendChild(tx(318,genY-3,'비상 BUS',{fill:'#16a34a','font-size':'6px','font-weight':'700'}));
+
+  // 비상 BUS 중앙에서 아래로 발전기 ACB까지
+  var gAcbY=genY+18;
+  g.appendChild(el('line',{x1:318,y1:genY,x2:318,y2:gAcbY,stroke:'#16a34a','stroke-width':'1.5','stroke-dasharray':'3 2'}));
+
+  // 발전기 ACB
+  var gAcb=el('g',{class:'ng'});
+  gAcb.appendChild(el('rect',{x:308,y:gAcbY,width:20,height:14,rx:2,fill:'var(--bg2)',stroke:'#16a34a','stroke-width':'1.5'}));
+  // ACB 심볼 (대각선 X)
+  gAcb.appendChild(el('line',{x1:312,y1:gAcbY+3,x2:324,y2:gAcbY+11,stroke:'#16a34a','stroke-width':'1.2'}));
+  gAcb.appendChild(el('line',{x1:324,y1:gAcbY+3,x2:312,y2:gAcbY+11,stroke:'#16a34a','stroke-width':'1.2'}));
+  gAcb.appendChild(tx(346,gAcbY+5,'발전기 ACB',{'text-anchor':'start',fill:'#16a34a','font-size':'6.5px','font-weight':'700'}));
+  gAcb.appendChild(tx(346,gAcbY+12,'4P 1,250A 65kA',{'text-anchor':'start',fill:'#15803d','font-size':'5.5px'}));
+  gAcb.onclick=function(){sd('gen_acb')};g.appendChild(gAcb);
+
+  // 발전기 ACB → 비상발전기 본체
+  var genBoxY=gAcbY+14;
+  g.appendChild(el('line',{x1:318,y1:genBoxY,x2:318,y2:genBoxY+12,stroke:'#16a34a','stroke-width':'1.5'}));
+
+  // 비상발전기 본체 (원 안에 G)
+  var genG=el('g',{class:'ng'});
+  var genCx=318, genCy=genBoxY+22;
+  genG.appendChild(el('circle',{cx:genCx,cy:genCy,r:14,fill:'#dcfce7',stroke:'#16a34a','stroke-width':'1.8'}));
+  genG.appendChild(tx(genCx,genCy+3,'G',{fill:'#166534','font-size':'14px','font-weight':'700'}));
+  // 라벨 정보 (원 아래쪽으로 배치 - 화면 가로 짤림 방지)
+  genG.appendChild(tx(genCx,genCy+26,'비상발전기 (EMG)',{fill:'#166534','font-size':'7px','font-weight':'700','text-anchor':'middle'}));
+  genG.appendChild(tx(genCx,genCy+35,'600kW / 750kVA',{fill:'#15803d','font-size':'6.5px','text-anchor':'middle'}));
+  genG.appendChild(tx(genCx,genCy+43,'3φ4W 380/220V',{fill:'#15803d','font-size':'6.5px','text-anchor':'middle'}));
+  genG.appendChild(tx(genCx,genCy+51,'공냉식 · 연료별치',{fill:'#15803d','font-size':'6.5px','text-anchor':'middle'}));
+  genG.onclick=function(){sd('gen')};g.appendChild(genG);
+
+  // 중앙 접지 심볼
+  y=b2+50;
+  g.appendChild(li(CX,y,CX,y+14,'gl'));
+  g.appendChild(el('line',{x1:CX-12,y1:y+14,x2:CX+12,y2:y+14,stroke:'var(--sym)','stroke-width':'1.5'}));
+  g.appendChild(el('line',{x1:CX-7,y1:y+19,x2:CX+7,y2:y+19,stroke:'var(--sym)','stroke-width':'1'}));
+  g.appendChild(el('line',{x1:CX-3,y1:y+24,x2:CX+3,y2:y+24,stroke:'var(--sym)','stroke-width':'.8'}));
+
+  // viewBox 끝: 발전기 마지막 라벨(genCy+51) + 여유 40px
+  var endY=Math.max(y+40, genCy+90);
+  svg.setAttribute('viewBox','0 0 380 '+endY);
+}
+
+// ═══ BUILD LV1 ═══
+function buildLV1(){
+  var svg=document.getElementById('svgLv1');svg.innerHTML='';var g=el('g',{});svg.appendChild(g);var CX=190,y=20;
+  g.appendChild(tx(CX,y,'LV1 상세 미믹 계통도',{fill:'var(--accent)','font-size':'12px','font-weight':'700'}));y+=20;
+
+  // BUS BAR info
+  var bbG=el('g',{class:'ng'});
+  bbG.appendChild(el('rect',{x:20,y:y,width:340,height:24,rx:4,fill:'var(--bus-light)',stroke:'var(--accent)','stroke-width':'1'}));
+  bbG.appendChild(tx(CX,y+12,'BUS BAR: 10t × 100 × 2   |   ELD 누전경보기: 16CCT',{fill:'var(--accent)','font-size':'8.5px','font-weight':'600'}));
+  bbG.onclick=function(){sd('busbar_lv1')};g.appendChild(bbG);y+=34;
+
+  // ═══ LV1-1 (14 feeders) ═══
+  var f11=[
+    {id:'lv11_1',label:'LN-1A',spec:'125AF/100AT',ka:'37kA'},
+    {id:'lv11_2',label:'LN-1B',spec:'250AF/250AT',ka:'37kA'},
+    {id:'lv11_3',label:'LN-1C',spec:'250AF/150AT',ka:'37kA'},
+    {id:'lv11_4',label:'LN-1D',spec:'250AF/225AT',ka:'37kA'},
+    {id:'lv11_5',label:'MCC-NA',spec:'125AF/100AT',ka:'37kA'},
+    {id:'lv11_6',label:'MCC-NB',spec:'125AF/50AT',ka:'37kA'},
+    {id:'lv11_7',label:'PP-전기차',spec:'250AF/175AT',ka:'37kA'},
+    {id:'lv11_8',label:'PP-AIR',spec:'400AF/350AT',ka:'50kA'},
+    {id:'lv11_9',label:'SPARE',spec:'400AF/400AT',ka:'50kA',spare:true},
+    {id:'lv11_10',label:'SPARE',spec:'250AF/250AT',ka:'37kA',spare:true},
+    {id:'lv11_11',label:'SPARE',spec:'250AF/250AT',ka:'37kA',spare:true},
+    {id:'lv11_12',label:'SPARE',spec:'125AF/125AT',ka:'37kA',spare:true},
+    {id:'lv11_13',label:'SPARE',spec:'125AF/125AT',ka:'37kA',spare:true},
+    {id:'lv11_14',label:'SPARE',spec:'125AF/125AT',ka:'37kA',spare:true},
+  ];
+  var b11=drawVBus(g,y,f11,'LV1-1');y=b11+6;
+  g.appendChild(el('line',{x1:32,y1:y,x2:32,y2:y+16,stroke:'var(--bus)','stroke-width':'3'}));y+=20;
+
+  // ═══ LV1-2 (ACB → BUS DUCT + PP feeders) ═══
+  var lv12Top=y;
+  var lv12H=440;
+  cub(g,10,lv12Top,360,lv12H,'LV1-2');
+  var busX=32,busTop=lv12Top+18;
+  g.appendChild(el('line',{x1:busX,y1:busTop,x2:busX,y2:lv12Top+lv12H-8,stroke:'var(--bus)','stroke-width':'4'}));
+  g.appendChild(tx(busX,busTop-6,'380V',{fill:'var(--accent)','font-size':'7px','font-weight':'600'}));
+
+  // ACB + BUS DUCT (on same row, BUS DUCT to the right of ACB)
+  var cy=busTop+20;
+  g.appendChild(li(busX,cy,busX+24,cy));
+
+  // ACB symbol
+  var acbG=el('g',{class:'ng'});var aw=24,ah=14;
+  acbG.appendChild(el('rect',{x:busX+24,y:cy-ah/2,width:aw,height:ah,rx:2,fill:'none',stroke:'var(--green)','stroke-width':'1.5'}));
+  acbG.appendChild(el('line',{x1:busX+27,y1:cy-ah/2+3,x2:busX+45,y2:cy+ah/2-3,stroke:'var(--green)','stroke-width':'1'}));
+  acbG.appendChild(el('line',{x1:busX+45,y1:cy-ah/2+3,x2:busX+27,y2:cy+ah/2-3,stroke:'var(--green)','stroke-width':'1'}));
+  acbG.appendChild(tx(busX+36,cy+16,'A.C.B',{fill:'var(--text)','font-size':'7.5px','font-weight':'600'}));
+  acbG.appendChild(tx(busX+36,cy+26,'4P 600V 50kA 1,600A',{fill:'var(--dim)','font-size':'6.5px'}));
+  acbG.appendChild(tx(busX+36,cy+35,'W/50, 51, 51G',{fill:'var(--dim)','font-size':'6px'}));
+  acbG.onclick=function(){sd('acb_lv12')};g.appendChild(acbG);
+
+  // Line from ACB right side to BUS DUCT
+  g.appendChild(el('line',{x1:busX+48,y1:cy,x2:busX+64,y2:cy,stroke:'var(--green)','stroke-width':'1.5'}));
+
+  // BUS DUCT (to the right of ACB)
+  var bdG=el('g',{class:'ng'});
+  bdG.appendChild(el('rect',{x:busX+64,y:cy-14,width:140,height:28,rx:4,fill:'#fef3c7',stroke:'#f59e0b','stroke-width':'1'}));
+  bdG.appendChild(tx(busX+134,cy-4,'BUS DUCT 3Ø4W 1,600A (AL)',{fill:'#92400e','font-size':'7.5px','font-weight':'600'}));
+  bdG.appendChild(tx(busX+134,cy+8,'→ AHU-2, AHU-3, PP-3F-CH, OAC-RF-N1',{fill:'#92400e','font-size':'6.5px'}));
+  bdG.onclick=function(){sd('busduct_dist')};g.appendChild(bdG);
+
+  // Separator
+  cy+=48;
+  g.appendChild(tx(busX+60,cy,'── 동력반(PP) 구역 ── ELD 06CCT',{fill:'var(--dim)','font-size':'8px','text-anchor':'start'}));
+  cy+=16;
+
+  // PP feeders
+  var ppFeeders=[
+    {id:'lv12_1',label:'PP-1A',spec:'400AF/350AT',ka:'50kA'},
+    {id:'lv12_2',label:'PP-1B',spec:'250AF/225AT',ka:'37kA'},
+    {id:'lv12_3',label:'PP-2A',spec:'630AF/500AT',ka:'65kA'},
+    {id:'lv12_4',label:'PP-2B',spec:'400AF/400AT',ka:'50kA'},
+    {id:'lv12_5',label:'PP-3A',spec:'250AF/150AT',ka:'37kA'},
+    {id:'lv12_6',label:'PP-WATER',spec:'250AF/250AT',ka:'37kA'},
+  ];
+  ppFeeders.forEach(function(f,i){
+    var fy=cy+i*52;var gr=el('g',{class:'ng'});var boxL=busX+24,boxW=90,boxH=40;
+    g.appendChild(li(busX,fy,boxL,fy));
+    gr.appendChild(el('rect',{x:boxL,y:fy-boxH/2,width:boxW,height:boxH,rx:5,fill:'var(--bg2)',stroke:'var(--accent)','stroke-width':'1'}));
+    var sx=boxL+18;
+    gr.appendChild(el('line',{x1:sx,y1:fy-boxH/2+3,x2:sx,y2:fy-8,stroke:'var(--green)','stroke-width':'1.2'}));
+    gr.appendChild(el('line',{x1:sx,y1:fy-8,x2:sx+5,y2:fy+2,stroke:'var(--green)','stroke-width':'1.5'}));
+    gr.appendChild(el('circle',{cx:sx,cy:fy+4,r:2,fill:'var(--green)'}));
+    gr.appendChild(el('line',{x1:sx,y1:fy+6,x2:sx,y2:fy+boxH/2-3,stroke:'var(--green)','stroke-width':'1.2'}));
+    gr.appendChild(el('path',{d:'M'+(sx-5)+' '+(fy-2)+' Q'+(sx-8)+' '+(fy+2)+' '+(sx-5)+' '+(fy+6),fill:'none',stroke:'var(--green)','stroke-width':'.8'}));
+    gr.appendChild(tx(boxL+58,fy-6,f.spec,{fill:'var(--text)','font-size':'7.5px','font-weight':'500'}));
+    gr.appendChild(tx(boxL+58,fy+6,f.ka,{fill:'var(--dim)','font-size':'7px'}));
+    var lx=boxL+boxW+10;
+    gr.appendChild(tx(lx,fy-5,(i+1)+'. '+f.label,{'text-anchor':'start',fill:'var(--text)','font-size':'9px','font-weight':'600'}));
+    gr.appendChild(tx(lx,fy+8,'4P | '+f.spec+' | '+f.ka,{'text-anchor':'start',fill:'var(--dim)','font-size':'7px'}));
+    gr.onclick=function(){sd(f.id)};g.appendChild(gr);
+  });
+
+  // LV1-3 placeholder
+  y=lv12Top+lv12H+16;
+  cub(g,10,y,360,50,'LV1-3 (태양광)');
+  g.appendChild(tx(190,y+28,'태양광 연계 — 추후 구성 예정',{fill:'var(--dim)','font-size':'9px'}));
+  y+=70;
+  svg.setAttribute('viewBox','0 0 380 '+y);
+}
+
+// ═══ BUILD LV2 ═══
+function buildLV2(){
+  var svg=document.getElementById('svgLv2');svg.innerHTML='';var g=el('g',{});svg.appendChild(g);var CX=190,y=20;
+  g.appendChild(tx(CX,y,'LV2 상세 미믹 계통도',{fill:'var(--accent)','font-size':'12px','font-weight':'700'}));y+=20;
+  var bbG=el('g',{class:'ng'});bbG.appendChild(el('rect',{x:20,y:y,width:340,height:24,rx:4,fill:'var(--bus-light)',stroke:'var(--accent)','stroke-width':'1'}));bbG.appendChild(tx(CX,y+12,'BUS BAR: 10t × 100 × 2   |   ELD 누전경보기: 10CCT',{fill:'var(--accent)','font-size':'8.5px','font-weight':'600'}));bbG.onclick=function(){sd('busbar_lv2')};g.appendChild(bbG);y+=34;
+
+  // LV2-1
+  var f21=[{id:'lv21_1',label:'OAHU-RF-N1',spec:'400AF/400AT',ka:'50kA'},{id:'lv21_2',label:'OAHU-RF-N2',spec:'400AF/400AT',ka:'50kA'},{id:'lv21_3',label:'OAHU-RF-N3',spec:'400AF/400AT',ka:'50kA'},{id:'lv21_4',label:'PP-1C',spec:'630AF/500AT',ka:'65kA'},{id:'lv21_5',label:'SPARE',spec:'400AF/350AT',ka:'50kA',spare:true},{id:'lv21_6',label:'SPARE',spec:'400AF/400AT',ka:'50kA',spare:true}];
+  y=drawVBus(g,y,f21,'LV2-1')+6;
+  g.appendChild(el('line',{x1:32,y1:y,x2:32,y2:y+12,stroke:'var(--bus)','stroke-width':'3'}));y+=16;
+
+  // LV2-2
+  var f22=[{id:'lv22_1',label:'SPARE',spec:'400AF/350AT',ka:'50kA',spare:true},{id:'lv22_2',label:'OAC-RF-N2',spec:'400AF/350AT',ka:'50kA'},{id:'lv22_3',label:'SPARE',spec:'400AF/300AT',ka:'50kA',spare:true},{id:'lv22_4',label:'터널멸균기-1',spec:'400AF/400AT',ka:'50kA'},{id:'lv22_5',label:'터널멸균기-2',spec:'400AF/400AT',ka:'50kA'},{id:'lv22_6',label:'SPARE',spec:'250AF/250AT',ka:'37kA',spare:true},{id:'lv22_7',label:'SPARE',spec:'250AF/250AT',ka:'37kA',spare:true},{id:'lv22_8',label:'SPARE',spec:'125AF/125AT',ka:'37kA',spare:true},{id:'lv22_9',label:'SPARE',spec:'125AF/125AT',ka:'37kA',spare:true}];
+  y=drawVBus(g,y,f22,'LV2-2')+6;
+
+  // ═══ ATS ═══
+  var busX=32,atsY=y,atsH=120;
+  g.appendChild(el('line',{x1:busX,y1:y,x2:busX,y2:atsY+18,stroke:'var(--bus)','stroke-width':'3'}));
+  var atsCy=atsY+40,outY=atsCy+14;
+  var atsGrp=el('g',{class:'ng'});
+  atsGrp.appendChild(el('line',{x1:busX,y1:atsY+18,x2:busX,y2:atsCy-10,stroke:'var(--green)','stroke-width':'1.5'}));
+  atsGrp.appendChild(el('circle',{cx:busX,cy:atsCy-10,r:2.5,fill:'var(--green)'}));
+  atsGrp.appendChild(el('circle',{cx:busX,cy:outY,r:3,fill:'var(--green)'}));
+  atsGrp.appendChild(el('line',{x1:busX,y1:atsCy-10,x2:busX+3,y2:outY-3,stroke:'var(--green)','stroke-width':'2'}));
+  var eX=busX+55;
+  atsGrp.appendChild(el('circle',{cx:eX,cy:atsCy-10,r:2.5,fill:'var(--dim)'}));
+  atsGrp.appendChild(el('line',{x1:eX,y1:atsCy-10,x2:busX+8,y2:outY-3,stroke:'var(--dim)','stroke-width':'1.2','stroke-dasharray':'3 2'}));
+  atsGrp.appendChild(el('line',{x1:busX,y1:outY,x2:busX,y2:atsY+atsH,stroke:'var(--bus)','stroke-width':'3'}));
+  atsGrp.appendChild(tx(busX-12,atsCy-10,'N',{fill:'var(--green)','font-size':'9px','font-weight':'700'}));
+  atsGrp.appendChild(tx(eX+10,atsCy-10,'E',{fill:'var(--dim)','font-size':'9px','font-weight':'700'}));
+  atsGrp.appendChild(tx(busX+28,atsCy-26,'A.T.S',{fill:'var(--text)','font-size':'10px','font-weight':'700'}));
+  atsGrp.appendChild(tx(busX+28,atsCy-15,'4P-600V 65kA 1,250A',{fill:'var(--dim)','font-size':'7.5px'}));
+  atsGrp.appendChild(tx(busX,outY+14,'출력→LV2-3/4',{'text-anchor':'start',fill:'var(--accent)','font-size':'7px','font-weight':'600'}));
+  atsGrp.onclick=function(){sd('ats_lv2')};g.appendChild(atsGrp);
+
+  // Generator
+  var genX=eX+100,genY=atsCy-10;
+  g.appendChild(el('line',{x1:eX,y1:genY,x2:genX-18,y2:genY,stroke:'var(--green)','stroke-width':'1.5','stroke-dasharray':'4 2'}));
+  var genGrp=el('g',{class:'ng'});
+  genGrp.appendChild(el('circle',{cx:genX,cy:genY,r:16,fill:'var(--bg2)',stroke:'var(--green)','stroke-width':'2'}));
+  genGrp.appendChild(tx(genX,genY-3,'G',{fill:'var(--green)','font-size':'14px','font-weight':'700'}));
+  genGrp.appendChild(el('path',{d:'M'+(genX-7)+' '+(genY+8)+' Q'+(genX-3)+' '+(genY+3)+' '+genX+' '+(genY+8)+' Q'+(genX+3)+' '+(genY+13)+' '+(genX+7)+' '+(genY+8),fill:'none',stroke:'var(--green)','stroke-width':'.8'}));
+  genGrp.appendChild(tx(genX,genY+26,'비상발전기',{fill:'var(--green)','font-size':'9px','font-weight':'700'}));
+  genGrp.appendChild(tx(genX,genY+38,'600kW / 750kVA',{fill:'var(--dim)','font-size':'7.5px'}));
+  genGrp.appendChild(tx(genX,genY+49,'3φ4W 380V/220V 60Hz',{fill:'var(--dim)','font-size':'7px'}));
+  genGrp.onclick=function(){sd('gen')};g.appendChild(genGrp);
+
+  g.appendChild(tx(busX+14,atsY+atsH-4,'BUS 10tx100x2 / 10tx60 | ELD 10·06·16CCT',{'text-anchor':'start',fill:'var(--dim)','font-size':'7px'}));
+  y=atsY+atsH+4;
+
+  // LV2-3
+  var f23=[{id:'lv23_1',label:'LE-1A (비상전등)',spec:'125AF/75AT',ka:'37kA'},{id:'lv23_2',label:'LE-1B (비상전등)',spec:'125AF/75AT',ka:'37kA'},{id:'lv23_3',label:'OAC-RF-E2',spec:'250AF/250AT',ka:'37kA'},{id:'lv23_4',label:'OAC-RF-E',spec:'125AF/125AT',ka:'37kA'},{id:'lv23_5',label:'MCC-F (소방)',spec:'125AF/125AT',ka:'37kA'},{id:'lv23_6',label:'MCC-E',spec:'125AF/100AT',ka:'37kA'}];
+  y=drawVBus(g,y,f23,'LV2-3 (발전기)')+6;
+  g.appendChild(el('line',{x1:32,y1:y,x2:32,y2:y+12,stroke:'var(--bus)','stroke-width':'3'}));y+=16;
+
+  // LV2-4
+  var f24=[{id:'lv24_1',label:'SPARE',spec:'125AF/125AT',ka:'37kA',spare:true},{id:'lv24_2',label:'P-EL-D',spec:'125AF/50AT',ka:'37kA'},{id:'lv24_3',label:'AHU-3E',spec:'250AF/225AT',ka:'37kA'},{id:'lv24_4',label:'OAHU-RF-E',spec:'400AF/300AT',ka:'50kA'},{id:'lv24_5',label:'SPARE',spec:'125AF/100AT',ka:'37kA',spare:true},{id:'lv24_6',label:'P-EL-A',spec:'125AF/50AT',ka:'37kA'},{id:'lv24_7',label:'P-EL-B',spec:'125AF/50AT',ka:'37kA'},{id:'lv24_8',label:'P-EL-C',spec:'125AF/50AT',ka:'37kA'},{id:'lv24_9',label:'LV-RB',spec:'125AF/50AT',ka:'37kA'},{id:'lv24_10',label:'AHU-2E',spec:'125AF/75AT',ka:'37kA'},{id:'lv24_11',label:'UPS',spec:'250AF/250AT',ka:'37kA'},{id:'lv24_12',label:'SPARE',spec:'125AF/125AT',ka:'37kA',spare:true}];
+  y=drawVBus(g,y,f24,'LV2-4 (발전기)')+20;
+  svg.setAttribute('viewBox','0 0 380 '+y);
+}
+
+buildMain();buildLV1();buildLV2();
+
+// ═══ DETAIL PANEL ═══
+function sd(id){
+  // Check if this MCCB has a panel layout
+  if(PANELS[id]){openFM(id);return}
+  var d=D[id];if(!d)return;var c='';for(var k in d.s){var v=d.s[k];var cl='';if(v.indexOf('kVA')!==-1||v.indexOf('kV')!==-1||v.indexOf('kA')!==-1||v.indexOf('MVA')!==-1)cl='bl';c+='<div class="sc"><div class="k">'+k+'</div><div class="vv '+cl+'">'+v+'</div></div>'}document.getElementById('dc').innerHTML='<h2>'+d.n+'</h2><span class="tb">'+d.t+'</span><div class="sg">'+c+'</div>';document.getElementById('ov').classList.add('show')
+}
+function cl(e){if(e.target===document.getElementById('ov'))document.getElementById('ov').classList.remove('show')}
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){document.getElementById('ov').classList.remove('show');closeFM()}
+});
+
+// ═══ PANEL LAYOUT DATA ═══
+var PANELS={
+  lv11_1:{
+    name:'LN-1A',
+    location:'지상 1층 계단실 5 벽체',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'100AT',ic:'37kA'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'영상고조파 저감장치',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'12A'},
+      {name:'LN-2A (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'하위 분전반',link:'ln_2a'},
+      {name:'LN-3A (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'하위 분전반',link:'ln_3a'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'MC-12b×2 일괄소등'},
+      {name:'L3 (전등)',note:'전자개폐기'},
+      {name:'R1 (전열)',note:'콘센트'},
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'LK1 (INTERLOCK)',note:'인터락'},
+      {name:'AC1 (AIR CURTAIN)',note:'에어커튼'},
+      {name:'SPARE',spare:true},{name:'SPARE',spare:true},{name:'SPARE',spare:true},
+    ],
+    right:[
+      {name:'L2 (전등)',note:'일반전등'},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'RM1 (M.F.D)',note:'설비전원'},
+      {name:'SPARE',spare:true},{name:'SPARE',spare:true},{name:'SPARE',spare:true},
+      {name:'SPARE',spare:true},{name:'SPARE',spare:true},{name:'SPARE',spare:true},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  lv11_2:{
+    name:'LN-1B',
+    location:'지상 1층 EPS "B"',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'ABS 204c',type:'MCCB',pole:'4P',af:'250AF',at:'250AT',ic:'37kA'},
+    metering:{ct:'3-CT 250/5A 5VA',device:'PSDM-WA (V/A/F/kW/kWh/PF)',indicator:'PL (표시등)'},
+    upper:[
+      {name:'영상고조파 저감장치',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'30A'},
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'LN-2B (분전반)',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'하위 분전반',link:'ln_2b'},
+      {name:'LN-3B (분전반)',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'하위 분전반',link:'ln_3b'},
+      {name:'LN-위험물 (위험물구역)',type:'MCCB',model:'ABS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'위험물 저장구역 전원'},
+      {name:'SPARE',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'PNL-2 MAIN (PM)',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'KIV 35SQ × 2'},
+    ],
+    outdoor:[
+      {name:'OL1 (옥외 외등)',note:'MC-12b×2 + 타이머 24TH'},
+      {name:'OL2 (옥외 외등)',note:'MC-12b×2 + 타이머 24TH'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×4'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'R13 (전열)',note:'콘센트'},
+      {name:'R15 (전열)',note:'콘센트'},
+      {name:'OR1 (옥외 전열)',note:'옥외 콘센트'},
+      {name:'AC1 (AIR CURTAIN)',note:'에어커튼'},
+      {name:'SP SPARE',spare:true},
+      {name:'SD2 (SPEED DOOR2)',note:'스피드도어 #2'},
+      {name:'SD3 (SPEED DOOR3)',note:'스피드도어 #3'},
+      {name:'NVR (한전신호)',note:'소방비상 신호'},
+    ],
+    right:[
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'L4 (전등)',note:'일괄소등'},
+      {name:'SP SPARE',spare:true},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'R10 (전열)',note:'콘센트'},
+      {name:'R12 (전열)',note:'콘센트'},
+      {name:'R14 (전열)',note:'콘센트'},
+      {name:'R16 (전열)',note:'콘센트'},
+      {name:'OR2 (옥외 전열)',note:'옥외 콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'R1 (통신장비 랙)',note:'통신랙 전원'},
+      {name:'L (점검등)',note:'점검등'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  lv11_3:{
+    name:'LN-1C',
+    location:'지상 1층 검체갱의실 하부벽체',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'ABS 204c',type:'MCCB',pole:'4P',af:'250AF',at:'150AT',ic:'37kA'},
+    metering:{ct:'3-CT 15/5A 5VA',device:'디지털 계측기 (V/A/F/kW/kWh/PF)',indicator:'PL (표시등)'},
+    upper:[
+      {name:'영상고조파 저감장치',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'18A'},
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'LN-2C (분전반)',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/75AT',ic:'37kA'},
+      {name:'PM PNL-2 MAIN',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'KIV 35SQ × 2',link:'pnl_2'},
+      {name:'SPARE',type:'MCCB',model:'ABS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+    ],
+    left:[
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'SD1 (SPEED DOOR)',note:'스피드도어 #1'},
+      {name:'SD3 (SPEED DOOR)',note:'스피드도어 #3'},
+      {name:'SH (단열셧터)',note:'단열셧터'},
+    ],
+    right:[
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'SD2 (SPEED DOOR)',note:'스피드도어 #2'},
+      {name:'R21 (전열)',note:'콘센트'},
+      {name:'R22 (전열)',note:'콘센트'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  lv11_4:{
+    name:'LN-1D',
+    location:'지상 1층 EPS "D"',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'ABS 204c',type:'MCCB',pole:'4P',af:'250AF',at:'225AT',ic:'37kA'},
+    metering:{ct:'3-CT 250/5A 5VA',device:'PSDM-WA (V/A/F/kW/kWh/PF)',indicator:'PL (표시등)'},
+    upper:[
+      {name:'영상고조파 저감장치',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'30A'},
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'LN-2D (분전반)',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/75AT',ic:'37kA',note:'하위 분전반',link:'ln_2d'},
+      {name:'LN-3C (분전반)',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/75AT',ic:'37kA',note:'하위 분전반',link:'ln_3c'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×3'},
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R9 (전열+자동문)',note:'전열 + 자동문'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'IAC 실내기',note:'동결건조기계실'},
+      {name:'LK1 (INTERLOCK)',note:'인터락 제어'},
+      {name:'SH (단열셧터)',note:'단열셧터'},
+      {name:'SD2 (SPEED DOOR)',note:'스피드도어 #2'},
+      {name:'SD3 (SPEED DOOR)',note:'스피드도어 #3'},
+    ],
+    right:[
+      {name:'AC1 (에어커튼1)',note:'에어커튼'},
+      {name:'R1 (통신장비 전원)',note:'통신장비'},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'R10 (전열)',note:'콘센트'},
+      {name:'R12 (전열)',note:'콘센트'},
+      {name:'AC2 (에어커튼2)',note:'에어커튼'},
+      {name:'TAC-02',note:'실내기'},
+      {name:'SD1 (SPEED DOOR)',note:'스피드도어 #1'},
+      {name:'방풍실 바닥난방',note:'바닥난방'},
+      {name:'IAC 실내기',note:'동결건조기계실'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  lv11_5:{
+    name:'MCC-NA',
+    location:'1층 보일러실 (벽부형)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'125AF',at:'100AT',ic:'37kA'},
+    metering:{ct:'3-CT 150/5A',device:'각 회로별 PM (전력계측) + EOCR + ZCT',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'BO-1101 (관류형 보일러)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/20AT',ic:'14kA',note:'3.35kW | 마그넷 + 모터'},
+      {name:'BO-1102 (관류형 보일러)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/20AT',ic:'14kA',note:'3.35kW | 마그넷 + 모터'},
+      {name:'BO-1103 (관류형 보일러)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/20AT',ic:'14kA',note:'3.35kW | 마그넷 + 모터'},
+      {name:'BO-1104 (관류형 보일러)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/20AT',ic:'14kA',note:'3.35kW | 마그넷 + 모터'},
+      {name:'SF-V1101 (전기실 급기팬)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'3.7kW | PM+EOCR+ZCT | CT 15/5A | 20uF'},
+      {name:'EF-V1101 (전기실 배기팬)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'3.7kW | PM+EOCR+ZCT | CT 15/5A | 20uF'},
+      {name:'SF-V1102 (보일러실 급기팬)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'EF-V1102 (보일러실 배기팬)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'EF-T1104 (터널 배기)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'0.75kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'DWP-1101 (배수펌프)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'DWP-1102 (배수펌프)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'HWP-1101 (순간 온수 가열기)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'14kA',note:'0.8kW | PM+EOCR | CT 10/5A | 10uF'},
+      {name:'EF-V1110 (기계실 배기)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'14kA',note:'0.4kW | PM+EOCR | CT 10/5A | 10uF'},
+      {name:'CF-1101 (기류순환팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'14kA',note:'1kW | PM+EOCR | CT 10/5A | 10uF'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'3P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv11_6:{
+    name:'MCC-NB',
+    location:'1층 저수조실 (자립형)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'50AF',at:'50AT',ic:'18kA'},
+    metering:{ct:'3-CT 40/5A',device:'각 회로별 PM (전력계측) + EOCR + ZCT',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'SF-V1103 (저수조실 급기팬)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'EF-V1103 (저수조실 배기팬)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'EF-V1105 (TP세병멸균실 배기팬-1)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.5kW | PM+EOCR | CT 5/5A | 10uF'},
+      {name:'EF-V1106 (TP세병멸균실 배기팬-2)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.5kW | PM+EOCR | CT 5/5A | 10uF'},
+      {name:'EF-V1107 (터널멸균기 배기팬)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/30AT',ic:'14kA',note:'0.75kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'EF-V1108 (공무사무실 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.2kW | PM+EOCR | CT 10/5A | 15uF'},
+      {name:'DWP-1103 (배수펌프)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'DWP-1104 (배수펌프)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'1.5kW | PM+EOCR+ZCT | CT 10/5A | 10uF'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'3P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'3P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv11_7:{
+    name:'PP-전기차',
+    location:'옥외 주차장',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'ABS 204c',type:'MCCB',pole:'4P',af:'250AF',at:'175AT',ic:'37kA'},
+    metering:{ct:'3-CT 200/5A 5VA',device:'PSDM-WA (V/A/F/kW/kWh/PF)',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'PNL P-전기차-A',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'분전반 P-전기차-A'},
+      {name:'P2 (b형) 완속충전기',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/40AT',ic:'6kA',note:'b형 완속충전기'},
+      {name:'P3 (b형) 완속충전기',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/40AT',ic:'6kA',note:'b형 완속충전기'},
+      {name:'P4 (b형) 완속충전기',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/40AT',ic:'6kA',note:'b형 완속충전기'},
+      {name:'한전지급 (W110A 메타링)',type:'METER',model:'W110A',pole:'-',spec:'150kW',ic:'-',note:'한전지급 직급 150kW'},
+      {name:'P2 (b형) 대형 완속충전기',type:'MCCB',model:'ABS 204c',pole:'4P',spec:'250AF/150AT',ic:'37kA',note:'b형 대용량 충전기'},
+      {name:'SP (예비)',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',spare:true,note:'예비'},
+      {name:'LE1 (전등)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'주차장 전등'},
+    ],
+    noLower:true,
+  },
+  lv11_8:{
+    name:'PP-AIR',
+    location:'3층 압축공기실 (벽부형)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-1',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'400AF',at:'350AT',ic:'50kA'},
+    metering:{ct:'3-CT 500/5A',device:'각 회로별 PM (전력계측) + EOCR + ZCT (EF-V1303)',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'CAM-1301 (AIR COMP.)',type:'ELCB',model:'-',pole:'3P',spec:'125AF/125AT',ic:'37kA',note:'37kW 공기압축기'},
+      {name:'CAM-1302 (AIR COMP.)',type:'ELCB',model:'-',pole:'3P',spec:'125AF/125AT',ic:'37kA',note:'37kW 공기압축기'},
+      {name:'CAM-1303 (AIR COMP.)',type:'ELCB',model:'-',pole:'3P',spec:'125AF/125AT',ic:'37kA',note:'37kW 공기압축기'},
+      {name:'CAM-1304 (AIR COMP.)',type:'ELCB',model:'-',pole:'3P',spec:'125AF/100AT',ic:'37kA',note:'37kW 공기압축기'},
+      {name:'AFT-101 (AFTERCOOLER)',type:'ELCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'0.4kW 애프터쿨러'},
+      {name:'ARD-101 (REF. AIR DRYER)',type:'ELCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'2.21kW 냉동식 에어드라이어'},
+      {name:'ADD-101 (DESC. AIR DRYER)',type:'ELCB',model:'-',pole:'3P',spec:'50AF/30AT',ic:'14kA',note:'10.5kW 흡착식 에어드라이어'},
+      {name:'EF-V1303 (COMP. 배기팬)',type:'ELCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'30kA',note:'5.5kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'SPARE',type:'ELCB',model:'-',pole:'3P',spec:'125AF/100AT',ic:'37kA',spare:true,note:'예비'},
+      {name:'REC-1 (REC TANK)',type:'ELCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.1kW 응축수 탱크'},
+    ],
+    noLower:true,
+  },
+  busduct_dist:{
+    name:'BUS DUCT 분배',
+    location:'LV1-2 → 4개 부하 분배',
+    voltage:'3PH 4W 380/220V',
+    from:'LV1-2 ACB',
+    main:{model:'AL-AL',type:'BUS DUCT',pole:'3Ø4W',af:'1,600A',at:'-',ic:'-'},
+    metering:{ct:'LV1-2 ACB 측 CT 1,600/5A',device:'-',indicator:'대용량 동력 분배용'},
+    upper:[
+      {name:'AHU-2 (공조기 #2)',type:'분전반',model:'MCC',pole:'4P',spec:'400AF/250AT',ic:'50kA',note:'2층 공조실 | 압력 105·104·102·103 INV',link:'ahu2'},
+      {name:'AHU-3 (공조기 #3)',type:'분전반',model:'MCC',pole:'4P',spec:'630AF/630AT',ic:'65kA',note:'3층 공조실 | AHU 7대 + 배기팬 7대',link:'ahu3'},
+      {name:'P-3F-CH (3층 공조실 칠러룸)',type:'분전반',model:'MCC',pole:'4P',spec:'400AF/350AT',ic:'37kA',note:'CHILLER 3대 + PP-FAN3',link:'p3fch'},
+      {name:'OAC-RF-N1 (옥상 공조기)',type:'분전반',model:'-',pole:'4P',spec:'400AF/400AT',ic:'37kA',note:'옥상 외조기 / 실외기 분전반',link:'oacrfn1'},
+    ],
+    noLower:true,
+  },
+  ahu2:{
+    name:'AHU-2',
+    location:'2층 공조실 (벽부형)',
+    voltage:'3PH 4W 380/220V',
+    from:'BUS DUCT',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'400AF',at:'250AT',ic:'50kA'},
+    metering:{ct:'3-CT 250/5A',device:'각 회로별 PM (전력계측) + EOCR + ZCT (SF-V1201)',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/40AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'AHU-1105 (공조기 105 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'20.5kW | INV PNL'},
+      {name:'AHU-1104 (공조기 104 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/20AT',ic:'14kA',note:'7.5kW | INV PNL'},
+      {name:'AHU-1102 (공조기 102 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'125AF/125AT',ic:'37kA',note:'52kW | INV PNL'},
+      {name:'AHU-1103 (공조기 103 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'125AF/125AT',ic:'37kA',note:'48kW | INV PNL'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',spare:true,note:'예비'},
+      {name:'SF-V1201 (동결건조기계실 급기 FAN)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.4kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/50AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  ahu3:{
+    name:'AHU-3',
+    location:'3층 공조실 (벽부형)',
+    voltage:'3PH 4W 380/220V',
+    from:'BUS DUCT',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'630AF',at:'630AT',ic:'65kA'},
+    metering:{ct:'3-CT 600/5A',device:'각 회로별 PM + EOCR + ZCT (배기팬)',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'AHU-1202 (공조기 1202 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'100AF/50AT',ic:'18kA',note:'20.5kW | INV PNL'},
+      {name:'AHU-1106 (공조기 1106 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'250AF/150AT',ic:'37kA',note:'66kW | INV PNL'},
+      {name:'AHU-1203 (공조기 1203 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'250AF/150AT',ic:'37kA',note:'66kW | INV PNL'},
+      {name:'AHU-1204 (공조기 1204 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'125AF/125AT',ic:'37kA',note:'52kW | INV PNL'},
+      {name:'AHU-1205 (공조기 1205 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'45kW | INV PNL'},
+      {name:'AHU-1107 (공조기 1107 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'45kW | INV PNL'},
+      {name:'AHU-1301 (공조기 1301 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'100AF/75AT',ic:'18kA',note:'29.5kW | INV PNL'},
+      {name:'EF-V1301 (기기분석실 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.5kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'EF-V1302 (안정성챔버실 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.5kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'EF-V1303 (흄후드 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.4kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'EF-V1304 (흄후드 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.4kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'EF-V1305 (폐기물멸균실 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.4kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'EF-V1306 (UPS실 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.4kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'EF-V1307 (예비실2 배기팬)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.2kW | PM+EOCR+ZCT | CT 10/5A | 20uF'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'125AF/100AT',ic:'37kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/40AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  p3fch:{
+    name:'P-3F-CH',
+    location:'3층 공조실 칠러룸',
+    voltage:'3PH 4W 380/220V',
+    from:'3층 BUS DUCT',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'350AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'CHR101 (CHILLER 01)',type:'ELB',model:'EBS 204c',pole:'4P',spec:'250AF/150AT',ic:'37kA',note:'칠러 #1 (대용량)'},
+      {name:'CHR102 (CHILLER 02)',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/125AT',ic:'37kA',note:'칠러 #2'},
+      {name:'CH301 (CHILLER 03)',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'칠러 #3'},
+      {name:'SPARE',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',spare:true,note:'예비'},
+      {name:'PNL PP-FAN3',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/50AT',ic:'37kA',note:'동력반 PP-FAN3 분기'},
+    ],
+    noLower:true,
+  },
+  oacrfn1:{
+    name:'OAC-RF-N1',
+    location:'옥상 (외조기/실외기 분전반)',
+    voltage:'3PH 4W 380/220V',
+    from:'BUS DUCT',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'400AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'3층 식당 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'3F 식당 외기'},
+      {name:'3층 기술행정사무실 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'3F 기술행정 외기'},
+      {name:'1층 동결건조기계실 실외기 ×2',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'18kA',note:'1F 동결건조기계실 외기 2대'},
+      {name:'1층 물류사무실 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/60AT',ic:'18kA',note:'1F 물류사무실 외기'},
+      {name:'2층 화장실·복도 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/60AT',ic:'18kA',note:'2F 화장실·복도 외기'},
+      {name:'1층 복도 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/40AT',ic:'18kA',note:'1F 복도 외기'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'2층 표시자재검사실 실외기',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'2F 표시자재검사실 외기'},
+      {name:'3층 중앙제어실·서버 실외기',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/30AT',ic:'2.5kA',note:'3F 중앙제어실·서버 외기'},
+      {name:'SPARE',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/30AT',ic:'2.5kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv21_1:{
+    name:'OAHU-RF-N1',
+    location:'옥상 (항온항습 AHU 외조기 분전반)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-1',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'400AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'OAHU1104 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1104 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1104 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1104 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (좌3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (우3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (좌4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1106 (우4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1206 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1206 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1206 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1206 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1104 (좌3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1104 (우3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/40AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (우)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv21_2:{
+    name:'OAHU-RF-N2',
+    location:'옥상 (항온항습 AHU 외조기 분전반 #2)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-1',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'400AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'OAHU1102 (좌) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1102 (우) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1103 (좌) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1103 (우) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (좌3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (우3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (좌4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1203 (우4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1107 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1107 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1107 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1107 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1107 (좌3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1107 (우3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'3층 문서고 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'3F 문서고'},
+      {name:'2층 복도 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'2F 복도'},
+      {name:'3층 방제실 실외기',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'3F 방제실'},
+      {name:'SPARE',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv21_3:{
+    name:'OAHU-RF-N3',
+    location:'옥상 (항온항습 AHU 외조기 분전반 #3)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-1',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'400AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'OAHU1202 (좌) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'항온항습 외기'},
+      {name:'OAHU1202 (우) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (좌3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (우3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (좌4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1204 (우4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1301 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1301 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1301 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'OAHU1301 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'항온항습 외기'},
+      {name:'3층 수처리실 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'3F 수처리실'},
+      {name:'UPS실 PAC A/C',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'UPS실 정밀공조'},
+      {name:'2층 동결건조기계실 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'2F 동결건조기계실'},
+      {name:'임원실 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'임원실 외기'},
+      {name:'전기실 실외기 (좌)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'전기실 외기'},
+      {name:'전기실 실외기 (우)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'전기실 외기'},
+      {name:'SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (우)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv22_2:{
+    name:'OAC-RF-N2',
+    location:'지붕층 (외조기 분전반 #2)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-2',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'350AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'3층 이화학실험실 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/75AT',ic:'37kA',note:'3F 이화학실험실'},
+      {name:'3층 DOAS 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/75AT',ic:'37kA',note:'3F DOAS'},
+      {name:'3층 DOAS 실외기 (#2)',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'3F DOAS #2'},
+      {name:'3층 QA사무실 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/75AT',ic:'18kA',note:'3F QA사무실 (100A)'},
+      {name:'3층 생산무실·회의실 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'18kA',note:'3F 생산사무실·회의실'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv23_1:{
+    name:'LE-1A',
+    location:'지상 1층 계단실5 벽체',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-3',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'75AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'영상고조파 저감장치',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'10A'},
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'LE-2A (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'하위 분전반'},
+      {name:'LE-3A (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'하위 분전반'},
+      {name:'LE-1D (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'하위 분전반'},
+      {name:'SPARE',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    left:[
+      {name:'LE1 (전등)',note:'일괄소등 MC-12b'},
+      {name:'LF1 (소방비상등)',note:'소방비상등'},
+      {name:'LF3 (소방비상등)',note:'소방비상등'},
+      {name:'SP SPARE',spare:true},
+    ],
+    right:[
+      {name:'IAC-04-E (실내기)',note:'실내기'},
+      {name:'LF2 (소방비상등)',note:'소방비상등'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  lv23_2:{
+    name:'LE-1B',
+    location:'지상 1층 EPS "B"',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-3',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'75AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'영상고조파 저감장치',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'10A'},
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'LE-2B (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'하위 분전반'},
+      {name:'LE-3B (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'하위 분전반'},
+      {name:'LE-1C (분전반)',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'하위 분전반'},
+      {name:'SPARE',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    left:[
+      {name:'LE1 (전등)',note:'일괄소등 MC-12b×2'},
+      {name:'LF1 (소방비상등)',note:'소방비상등'},
+      {name:'LF3 (소방비상등)',note:'소방비상등'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+    ],
+    right:[
+      {name:'SP SPARE',spare:true},
+      {name:'LF2 (소방비상등)',note:'소방비상등'},
+      {name:'LF4 (소방비상등)',note:'소방비상등'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  lv23_3:{
+    name:'OAC-RF-E2',
+    location:'지붕층 (비상 실외기 분전반 #2)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-3 (발전기 연계)',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'250AF',at:'250AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'1층 완제품보관소 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'1F 완제품보관소 (비상)'},
+      {name:'2층 완제품보관소 실외기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'2F 완제품보관소 (비상)'},
+      {name:'3층 검체보관소 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'37kA',note:'3F 검체보관소 (비상)'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv23_5:{
+    name:'MCC-F (소방부하)',
+    location:'1층 저수조실 (자립형)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-3 (발전기 연계)',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'125AF',at:'125AT',ic:'37kA'},
+    metering:{ct:'3-CT 150/5A',device:'각 회로별 PM + EOCR + ZCT (Y-Δ 기동)',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'FP-1 (소화설비 주PUMP)',type:'MCCB',model:'-',pole:'3P',spec:'125AF/75AT',ic:'37kA',note:'30kW | Y-Δ 기동 | PM+EOCR+ZCT | CT 100/5A | 소방 주펌프'},
+      {name:'FP-2 (소화설비 예비PUMP)',type:'MCCB',model:'-',pole:'3P',spec:'125AF/75AT',ic:'37kA',note:'30kW | Y-Δ 기동 | PM+EOCR+ZCT | CT 100/5A | 소방 예비펌프'},
+      {name:'FP-3 (소화설비 충압PUMP)',type:'MCCB',model:'-',pole:'3P',spec:'50AF/20AT',ic:'14kA',note:'2.2kW | 직입기동 | PM+EOCR+ZCT | CT 10/5A | 소방 충압펌프'},
+    ],
+    noLower:true,
+  },
+  lv23_6:{
+    name:'MCC-E',
+    location:'1층 저수조실 (자립형)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-3 (발전기 연계)',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'125AF',at:'100AT',ic:'37kA'},
+    metering:{ct:'3-CT 150/5A',device:'각 회로별 PM + EOCR + ZCT (P-103)',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'P-101 (시수펌프 부스터) - INV',type:'MCCB',model:'-',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'5.5kW × 2 | 인버터 제어 | 시수 부스터 펌프'},
+      {name:'SPARE - INV',type:'MCCB',model:'-',pole:'3P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비 (인버터)'},
+      {name:'P-103 (배수펌프)',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'30kA',note:'0.2kW | PM+EOCR+ZCT | CT 10/5A | 15uF'},
+      {name:'CDU-1F-1 (저온창고 실외기)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'21kW | 저온창고 실외기'},
+      {name:'RM-01 (저온창고 RCP)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/20AT',ic:'14kA',note:'5kW | 저온창고 냉장순환펌프'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'3P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv24_2:{
+    name:'P-EL-D',
+    location:'ELEV 기계실 (엘리베이터 D호기)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-4 (발전기 연계)',
+    main:{model:'ABS 54c',type:'MCCB',pole:'4P',af:'50AF',at:'50AT',ic:'18kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'EL-3 (엘리베이터 2.5 TON)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'2.5톤 엘리베이터 D호기 (비상)'},
+      {name:'L-1 (전등)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'기계실 전등'},
+      {name:'R-1 (전열)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'기계실 콘센트'},
+    ],
+    noLower:true,
+  },
+  lv24_3:{
+    name:'AHU-3E',
+    location:'3층 공조실 (벽부형)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-4 (발전기 연계)',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'250AF',at:'200AT',ic:'37kA'},
+    metering:{ct:'3-CT 200/5A',device:'-',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'AHU-1201 (공조기 1201 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/40AT',ic:'14kA',note:'22.5kW | 인버터 제어 | 비상 공조기'},
+      {name:'AHU-1205 (공조기 1205 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'125AF/100AT',ic:'37kA',note:'41kW | 인버터 제어 | 비상 공조기'},
+      {name:'CTHC-1301 (CTHC 1301 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'125AF/75AT',ic:'37kA',note:'36kW | 인버터 제어 | 항온항습 컨트롤러'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/30AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv24_4:{
+    name:'OAHU-RF-E',
+    location:'옥상 (비상 항온항습 AHU 외조기 분전반)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-4 (발전기 연계)',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'300AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'OAHU1101 (좌) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1102 (우) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1201 (좌) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1201 (우) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1205 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1205 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1205 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1205 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (좌1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (우1) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (좌2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (우2) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (좌3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (우3) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (좌4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OAHU1105 (우4) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'비상 항온항습 외기'},
+      {name:'OCTHC-1301 (좌) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기 (CTHC 연계)'},
+      {name:'OCTHC-1301 (우) 항온항습 AHU 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'비상 항온항습 외기 (CTHC 연계)'},
+    ],
+    noLower:true,
+  },
+  lv23_4:{
+    name:'OAC-RF-E',
+    location:'옥상 (비상 실외기 분전반 - 반제품보관실)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-3 (발전기 연계)',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'125AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'1층 반제품보관실 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'1F 반제품보관실 (비상)'},
+      {name:'2층 반제품보관실 실외기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'2F 반제품보관실 (비상)'},
+      {name:'CDU-1 (CONDENSING UNIT)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'콘덴싱 유닛 #1'},
+      {name:'CDU-2 (CONDENSING UNIT)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'콘덴싱 유닛 #2'},
+      {name:'CDU-3 (CONDENSING UNIT)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'콘덴싱 유닛 #3'},
+      {name:'CDU-4 (CONDENSING UNIT)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'콘덴싱 유닛 #4'},
+      {name:'CDU01 (CONDENSING UNIT)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'콘덴싱 유닛 #01'},
+      {name:'SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv24_6:{
+    name:'P-EL-A',
+    location:'ELEV 기계실 (엘리베이터 A호기)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-4 (발전기 연계)',
+    main:{model:'ABS 54c',type:'MCCB',pole:'4P',af:'50AF',at:'50AT',ic:'18kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'EL-1 (24인승 엘리베이터)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'24인승 엘리베이터 A호기 (비상)'},
+      {name:'SP SPARE',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SP SPARE',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv24_7:{
+    name:'P-EL-B',
+    location:'ELEV 기계실 (엘리베이터 B호기)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-4 (발전기 연계)',
+    main:{model:'ABS 54c',type:'MCCB',pole:'4P',af:'50AF',at:'50AT',ic:'18kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'EL-1 (24인승 엘리베이터)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'24인승 엘리베이터 B호기 (비상)'},
+      {name:'L-1 (전등)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'기계실 전등'},
+      {name:'R-1 (전열)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'기계실 콘센트'},
+    ],
+    noLower:true,
+  },
+  lv24_8:{
+    name:'P-EL-C',
+    location:'ELEV 기계실 (엘리베이터 C호기 - 화물용)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-4 (발전기 연계)',
+    main:{model:'ABS 54c',type:'MCCB',pole:'4P',af:'50AF',at:'50AT',ic:'18kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'EL-3 (2.5 TON 화물 엘리베이터)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'2.5톤 화물 엘리베이터 C호기 (비상)'},
+      {name:'L-1 (전등)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'기계실 전등'},
+      {name:'R-1 (전열)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'기계실 콘센트'},
+    ],
+    noLower:true,
+  },
+  lv24_9:{
+    name:'LV-RB (RB-LV)',
+    location:'22.9kV 수변전실 (DC 제어전원·배터리)',
+    voltage:'AC 380/220V → DC 110V',
+    from:'LV 2-4 PNL',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'125AF',at:'50AT',ic:'37kA'},
+    metering:{ct:'AC: EF | DC: SHUNT × 2 (전류측정)',device:'DRY TR 380/110V 5kVA + Silicon Rectifier DC 110V 30A + DIGITAL METER + NVR',indicator:'BATTERY: 무보수밀폐식 12V 150AH × 9CELL (108V 축전지)'},
+    upper:[
+      {name:'AC 인입 MCCB',type:'MCCB',model:'-',pole:'4P',spec:'125AF/50AT',ic:'37kA',note:'AC 3Ø 4W 380/220V 인입'},
+      {name:'RECTIFIER MCCB (정류기 출력)',type:'MCCB',model:'-',pole:'2P',spec:'125AF/100AT',ic:'20kA',note:'DC 250V | Silicon Rectifier DC 110V 30A 출력'},
+      {name:'BATTERY MCCB (축전지)',type:'MCCB',model:'-',pole:'2P',spec:'125AF/100AT',ic:'20kA',note:'DC 250V | 무보수밀폐식 12V 150AH × 9CELL'},
+      {name:'LBS 조작전원',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'10kA',note:'DC 250V | LBS 차단기 조작용'},
+      {name:'VCB 조작전원',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'10kA',note:'DC 250V | VCB 차단기 조작용'},
+      {name:'ACB 조작전원',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'10kA',note:'DC 250V | ACB 차단기 조작용'},
+      {name:'SPARE 전원',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'10kA',spare:true,note:'DC 250V | 예비'},
+      {name:'SPARE 전원',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'10kA',spare:true,note:'DC 250V | 예비'},
+      {name:'D.C LTG. SPARE',type:'MCCB',model:'-',pole:'2P',spec:'50AF/20AT',ic:'10kA',spare:true,note:'DC 250V | DC 비상등 예비'},
+    ],
+    noLower:true,
+  },
+  lv24_10:{
+    name:'AHU-2E',
+    location:'2층 공조실 (비상 공조기 분전반)',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-4 (발전기 연계)',
+    main:{model:'-',type:'MCCB',pole:'4P',af:'125AF',at:'75AT',ic:'37kA'},
+    metering:{ct:'3-CT 75/5A',device:'-',indicator:'S.P.D + GT 접지단자대'},
+    upper:[
+      {name:'AHU-1101 (공조기 1101 INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'16.5kW | 인버터 제어 | 비상 공조기'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/40AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'EXU-INT (EXU INV.PNL)',type:'MCCB',model:'-',pole:'4P',spec:'50AF/20AT',ic:'14kA',note:'7.5kW | 인버터 제어 | 배기유닛'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/50AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'MCCB',model:'-',pole:'4P',spec:'50AF/50AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  pnl_2:{
+    name:'PNL-2',
+    location:'LN-1C 하위 (PM PNL-2 MAIN 인입)',
+    voltage:'3PH 4W 380/220V',
+    from:'LN-1C / PM PNL-2 MAIN',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'100AT',ic:'37kA'},
+    metering:{ct:'KIV 35SQ × 2 인입',device:'MC-12b × 3 (일괄소등스위치)',indicator:'-'},
+    upper:[
+      {name:'EF-T1101 (1F 화장실 배기팬)',type:'MCCB',model:'BS32d',pole:'2P',spec:'30AF/20AT',ic:'14kA',note:'24hr 운전 | EOCR PMPC-IS2DB2-Z 2.5-4A | MC-12b | 1Ø 1.5kW'},
+      {name:'EF-U1104 (1F 동결기계실 배기팬)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',note:'EOCR PMPC-IS2DB2-Z 2.5-4A | MC-12b | 3Ø 1.5kW'},
+      {name:'SF-U1104 (1F 동결기계실 급기팬)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',note:'EOCR PMPC-IS2DB2-Z 2.5-4A | MC-12b | 3Ø 1.5kW'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등'},
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'R1 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R9 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'R14 (전열)',note:'핸드드라이(여) (누전 15mA)'},
+      {name:'R16 (전열)',note:'핸드드라이(남) (누전 15mA)'},
+      {name:'R17 (전열)',note:'비데(남) (누전 15mA)'},
+      {name:'R19 (전열)',note:'콘센트'},
+      {name:'R23 (전열)',note:'콘센트'},
+    ],
+    right:[
+      {name:'P-U1001',note:'PIT배기펜'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'R2 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R10 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R12 (전열)',note:'콘센트'},
+      {name:'R13 (전열)',note:'비데(여,외부) (누전 15mA)'},
+      {name:'R20 (전열)',note:'콘센트'},
+      {name:'R23 (전열)',note:'콘센트'},
+      {name:'R24 (전열)',note:'콘센트'},
+      {name:'LK1 INTERLOCK',note:'인터락 제어'},
+      {name:'TAC-01',note:'실내기'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  ln_2a:{
+    name:'LN-2A',
+    location:'지상 2층 EPS "A"',
+    voltage:'3PH 4W 380/220V',
+    from:'LN-1A',
+    main:{model:'ABN 54c',type:'MCCB',pole:'4P',af:'50AF',at:'50AT',ic:'14kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SP SPARE (좌)',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SP SPARE (우)',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×3'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'R1 (전열)',note:'콘센트'},
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'SD1 (SPEED DOOR)',note:'스피드도어 #1'},
+      {name:'RT (통신장비 RACK)',note:'통신장비'},
+      {name:'IAC3 (실내기)',note:'실내기'},
+    ],
+    right:[
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'U+5G',note:'전등 U+5G'},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'R10 (전열)',note:'콘센트'},
+      {name:'LK1 (INTERLOCK)',note:'인터락 제어'},
+      {name:'SD2 (SPEED DOOR)',note:'스피드도어 #2'},
+      {name:'IAC2 (실내기)',note:'실내기'},
+      {name:'NVR (한전신호)',note:'소방비상 신호'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  ln_3a:{
+    name:'LN-3A',
+    location:'지상 3층 EPS "A"',
+    voltage:'3PH 4W 380/220V',
+    from:'LN-1A',
+    main:{model:'ABN 54c',type:'MCCB',pole:'4P',af:'50AF',at:'50AT',ic:'14kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'압력감압형 80/20A',indicator:'PL (표시등)'},
+    upper:[
+      {name:'MAIN MCCB',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/50AT',ic:'14kA',note:'4P 50/50 14kA 메인'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×3'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R15 (전열·인테리어)',note:'국제회의실'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'R2 (통신장비 RACK)',note:'통신장비'},
+      {name:'IAC (실내기)',note:'실내기'},
+      {name:'SP SPARE',spare:true},
+      {name:'RM1 (M.F.D 전원)',note:'M.F.D 전원 (4P 30/30)'},
+      {name:'ERV-1 (전열교환기 1)',note:'전열교환기 #1'},
+      {name:'ERV-3 (전열교환기 3)',note:'전열교환기 #3'},
+      {name:'SP SPARE',spare:true},
+    ],
+    right:[
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'L4 (전등)',note:'일괄소등'},
+      {name:'R5 (전열·인테리어교체)',note:'국제회의실 (MCCB)'},
+      {name:'R12 (전열·인테리어)',note:'국제회의실'},
+      {name:'R10 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R1 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'AC1 (AIR CURTAIN)',note:'에어커튼'},
+      {name:'SP SPARE',spare:true},
+      {name:'L (점검등)',note:'점검등'},
+      {name:'RM2 (M.F.D 전원)',note:'M.F.D 전원 (4P 30/30)'},
+      {name:'ERV-2 (전열교환기 2)',note:'전열교환기 #2'},
+      {name:'ERV-4 (전열교환기 4)',note:'전열교환기 #4'},
+      {name:'NVR (한전신호)',note:'소방비상 신호'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  ln_2b:{
+    name:'LN-2B',
+    location:'지상 2층 원자재보관실 하부 벽체',
+    voltage:'3PH 4W 380/220V',
+    from:'LN-1B',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'100AT',ic:'37kA'},
+    metering:{ct:'3-CT 100/5A 5VA',device:'PSDM-WA (V/A/F/kW/kWh/PF)',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (우)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'EF-U1202 (공조실 배기팬)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',note:'3.7kW | EOCR PMPC-IS2DB2-Z 6~9A | MC-12b | 3Ø 20uF'},
+      {name:'SPARE (동력)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비 (3Ø 동력 부하용) | EOCR PMPC-IS2DB2-Z 6~9A | MC-12b'},
+      {name:'SPARE (동력)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비 (3Ø 동력 부하용) | EOCR PMPC-IS2DB2-Z 6~9A | MC-12b'},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE',type:'ELB',model:'EBS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×3'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'R1 (전열)',note:'콘센트'},
+      {name:'R3 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R5 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'R13 (전열)',note:'콘센트'},
+      {name:'R15 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R17 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'L5 (점검등)',note:'반자위 점검등'},
+      {name:'AC1 (AIR CURTAIN)',note:'에어커튼'},
+      {name:'SP SPARE',spare:true},
+    ],
+    right:[
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'L4 (전등)',note:'일괄소등'},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'R10 (전열)',note:'콘센트'},
+      {name:'R12 (전열)',note:'콘센트'},
+      {name:'R14 (전열)',note:'콘센트'},
+      {name:'R16 (전열)',note:'콘센트'},
+      {name:'R18 (전열)',note:'콘센트'},
+      {name:'IAC-2-1 (실내기)',note:'실내기'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'NVR (한전신호)',note:'소방비상 신호'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  ln_3b:{
+    name:'LN-3B',
+    location:'지상 3층 폐기물전실 앞 복도',
+    voltage:'3PH 4W 380/220V',
+    from:'LN-1B',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'100AT',ic:'37kA'},
+    metering:{ct:'3-CT 100/5A 5VA',device:'PSDM-WA (V/A/F/kW/kWh/PF)',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPARE (좌·동력)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'동력 예비 | EOCR PMPC-IS2DB2-Z 2.5~4A | MC-12b | 3Ø 10uF'},
+      {name:'SPARE (우)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×4'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'R1 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'R12 (전열)',note:'콘센트 (누전 15mA)'},
+      {name:'R15 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'R28 (비데·여)',note:'여자화장실 비데 (누전 15mA)'},
+      {name:'R26 (비데·여)',note:'여자화장실 비데 (누전 15mA)'},
+      {name:'R30 (핸드드라이·여)',note:'여자화장실 핸드드라이어 (누전 15mA)'},
+      {name:'R32 (비데·남)',note:'남자화장실 비데 (누전 15mA)'},
+      {name:'R34 (비데·남)',note:'남자화장실 비데'},
+      {name:'LK1 (INTERLOCK)',note:'인터락 제어'},
+      {name:'IAC3-5 (실내기)',note:'실내기'},
+      {name:'IAC3-9 (실내기)',note:'실내기'},
+      {name:'IAC3-11 (실내기)',note:'실내기'},
+      {name:'ERC-5 (전열교환기-5)',note:'전열교환기 #5'},
+      {name:'IAC-1 (실내기 - UPS실)',note:'UPS실 실내기'},
+      {name:'R22 (식당가구 전열)',note:'식당가구 콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+    ],
+    right:[
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'L4 (전등)',note:'일괄소등'},
+      {name:'L (점검등)',note:'점검등'},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'R10 (전열)',note:'콘센트'},
+      {name:'R13 (전열)',note:'콘센트'},
+      {name:'R14 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'R27 (비데·여)',note:'여자화장실 비데 (누전 15mA)'},
+      {name:'R29 (화장대·여)',note:'여자화장실 화장대 (누전 15mA)'},
+      {name:'R31 (핸드드라이·남)',note:'남자화장실 핸드드라이어 (누전 15mA)'},
+      {name:'R33 (비데·남)',note:'남자화장실 비데'},
+      {name:'AC1 (AIR CURTAIN)',note:'에어커튼'},
+      {name:'EF-T1301 (화장실 배기팬)',note:'1Ø 0.5kW | MCCB+EOCR PMPC-IS2DB2-Z 2.5-4A | MC-12b | 1Ø 20uF'},
+      {name:'IAC3-4 (실내기)',note:'실내기'},
+      {name:'IAC3-8 (실내기)',note:'실내기'},
+      {name:'IAC-3-10 (실내기)',note:'실내기'},
+      {name:'ERC-6 (전열교환기-6)',note:'전열교환기 #6'},
+      {name:'R23 (회의실 전자칠판)',note:'회의실 전자칠판'},
+      {name:'SP SPARE',spare:true},
+      {name:'NVR (한전신호)',note:'소방비상 신호'},
+      {name:'SP SPARE',spare:true},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  ln_2d:{
+    name:'LN-2D',
+    location:'지상 2층 Pallet 세척실 외부벽체',
+    voltage:'3PH 4W 380/220V',
+    from:'LN-1D',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'75AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'W·H·M (원격검침용 전력량계) 80(20)A',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPARE (좌1·동력)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'3Ø 동력 예비 | EOCR PMPC-IS2DB2-Z 6~9A | MC-12b | 3Ø 20uF'},
+      {name:'SPARE (우1·동력)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'3Ø 동력 예비 | EOCR PMPC-IS2DB2-Z 6~9A | MC-12b | 3Ø 20uF'},
+      {name:'SPARE (좌2·동력)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'3Ø 동력 예비 | EOCR PMPC-IS2DB2-Z 6~9A | MC-12b | 3Ø 20uF'},
+      {name:'SPARE (우2·동력)',type:'MCCB',model:'ABS 33c',pole:'3P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'3Ø 동력 예비 | EOCR PMPC-IS2DB2-Z 6~9A | MC-12b | 3Ø 20uF'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×2'},
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'R1 (전열)',note:'콘센트'},
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'CF-1201 (2층 기류순환팬)',note:'1Ø 1.8kW | MCCB BS32d + EOCR PMPC-IS2DB2-Z 8~12A | MC-12b | 1Ø 20uF'},
+      {name:'SPARE (1상 220V 동력)',note:'MCCB BS32d + EOCR PMPC-IS2DB2-Z 2.5~4A | MC-12b | 동력 예비'},
+      {name:'IAC-2-2 (실내기)',note:'실내기'},
+    ],
+    right:[
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'SD1 (SPEED DOOR)',note:'스피드도어 #1'},
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  ln_3c:{
+    name:'LN-3C',
+    location:'지상 3층 QC사무실 벽체',
+    voltage:'3PH 4W 380/220V',
+    from:'LN-1D',
+    main:{model:'ABS 104c',type:'MCCB',pole:'4P',af:'125AF',at:'75AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'W·H·M (원격검침용 전력량계) 80(20)A',indicator:'PL (표시등)'},
+    upper:[
+      {name:'MAIN MCCB',type:'MCCB',model:'ABS 104c',pole:'4P',spec:'125AF/75AT',ic:'37kA',note:'4P 125/75 37kA 메인'},
+    ],
+    left:[
+      {name:'L1 (전등)',note:'일괄소등 MC-12b×3'},
+      {name:'L2 (전등)',note:'일괄소등'},
+      {name:'L3 (전등)',note:'일괄소등'},
+      {name:'R1 (전열)',note:'콘센트'},
+      {name:'R3 (전열)',note:'콘센트'},
+      {name:'R4 (전열)',note:'콘센트'},
+      {name:'R7 (전열)',note:'콘센트'},
+      {name:'R9 (전열)',note:'콘센트'},
+      {name:'R11 (전열)',note:'콘센트'},
+      {name:'R13 (전열)',note:'콘센트'},
+      {name:'R14 (전열)',note:'콘센트'},
+      {name:'SP SPARE',spare:true},
+      {name:'IAC3-1 (실내기)',note:'실내기'},
+      {name:'LED-3 (로비전등)',note:'로비 LED 전등'},
+      {name:'LED-4 (로비전등)',note:'로비 LED 전등'},
+      {name:'EX (소방유도등)',note:'소방 유도등 (비상)'},
+    ],
+    right:[
+      {name:'SP SPARE',spare:true},
+      {name:'SP SPARE',spare:true},
+      {name:'간판',note:'간판 조명'},
+      {name:'R2 (전열)',note:'콘센트'},
+      {name:'R5 (전열)',note:'콘센트'},
+      {name:'R6 (전열)',note:'콘센트'},
+      {name:'R8 (전열)',note:'콘센트'},
+      {name:'R10 (전열)',note:'콘센트'},
+      {name:'R12 (전열)',note:'콘센트'},
+      {name:'LED-1 (로비전등)',note:'로비 LED 전등'},
+      {name:'LED-2 (로비전등)',note:'로비 LED 전등'},
+      {name:'IAC3-2 (실내기)',note:'실내기'},
+      {name:'IAC3-6 (실내기)',note:'실내기'},
+      {name:'IAC3-12 (실내기)',note:'실내기'},
+      {name:'LED-5 (로비전등)',note:'로비 LED 전등'},
+      {name:'LED-6 (로비전등)',note:'로비 LED 전등'},
+    ],
+    lowerSpec:'ELB (LRN32C) 2P 30AF/20AT 2.5kA',
+  },
+  lv12_1:{
+    name:'PP-1A',
+    location:'지상 1층 VIAL 포장실',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-2',
+    main:{model:'ABN 404c',type:'MCCB',pole:'4P',af:'400AF',at:'300AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'1. 알루스',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'알루스 (포장설비)'},
+      {name:'2. 고압증기멸균기 Ca1',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'CA 멸균기 #1'},
+      {name:'3. 고압증기멸균기 Ca2',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'CA 멸균기 #2'},
+      {name:'4. 고압증기멸균기 TP1',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'TP 멸균기 #1'},
+      {name:'5. 고압증기멸균기 TP2',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'TP 멸균기 #2'},
+      {name:'6. 고압증기멸균기 (세탁실)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'세탁실 멸균기'},
+      {name:'7. O-RABS1',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'O-RABS #1 (Restricted Access Barrier System)'},
+      {name:'8. 조제탱크 70L',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'70L 조제탱크'},
+      {name:'9. 충전기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'VIAL 충전기 #1'},
+      {name:'10. 충전기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',note:'VIAL 충전기 #2'},
+      {name:'11. O-RABS2',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'O-RABS #2'},
+      {name:'12. 캡핑기 (CA)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'CA 캡핑기'},
+      {name:'PM PNL-2 MAIN',type:'MCCB',model:'ABS 204c',pole:'4P',spec:'250AF/150AT',ic:'37kA',note:'KIV 50SQ × 2 인입 | 하위 PNL-1 분기',link:'vial_pnl2'},
+    ],
+    noLower:true,
+  },
+  vial_pnl2:{
+    name:'PNL-2 (VIAL 포장 하위)',
+    location:'지상 1층 VIAL 포장실 (PP-1A 하위)',
+    voltage:'3PH 4W 380/220V',
+    from:'PP-1A / PM PNL-2 MAIN',
+    main:{model:'ABS 204c',type:'MCCB',pole:'4P',af:'250AF',at:'150AT',ic:'37kA'},
+    metering:{ct:'KIV 50SQ × 2 인입',device:'-',indicator:'-'},
+    upper:[
+      {name:'13. 라벨러',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'VIAL 라벨링 장치'},
+      {name:'14. TRAY 1번 공급장치',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'TRAY #1 공급'},
+      {name:'15. HC400 (소케이스)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'소케이스 포장기 HC400'},
+      {name:'16. HC100 (중케이스)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'중케이스 포장기 HC100'},
+      {name:'17. VCP (대박스)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'대박스 포장 VCP'},
+      {name:'18. SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/40AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'19. SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'20. SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'21. O-RABS3',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'격리형 무균조작 #3'},
+      {name:'22. O-RABS4',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'격리형 무균조작 #4'},
+      {name:'24. 캡핑기 (TP)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'TP 캡핑기'},
+      {name:'SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (우)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (우)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (우)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv12_2:{
+    name:'PP-1B',
+    location:'지상 1층 VIAL 포장실',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-2',
+    main:{model:'ABS 204c',type:'MCCB',pole:'4P',af:'250AF',at:'175AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'27. 클린부스',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'클린부스 #27'},
+      {name:'28. 클린부스',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'클린부스 #28'},
+      {name:'29. 클린부스',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'클린부스 #29 (대용량)'},
+      {name:'30. 클린부스',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'클린부스 #30 (대용량)'},
+      {name:'31. 클린부스',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'클린부스 #31'},
+      {name:'32. 칭량부스',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'칭량부스 #32'},
+      {name:'33. 칭량부스',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'칭량부스 #33'},
+      {name:'34. SPARE',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'35. 삼방지게차',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'삼방향 지게차 #35'},
+      {name:'36. 삼방지게차',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'삼방향 지게차 #36'},
+      {name:'37. 칭량부스 (2대)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'칭량부스 2대 통합'},
+      {name:'38. SPARE',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',spare:true,note:'예비'},
+      {name:'SP 3상 전원박스 (좌)',type:'MCCB',model:'ABS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'3상 전원박스 (이동식 동력 콘센트)'},
+      {name:'SP 3상 전원박스 (우)',type:'MCCB',model:'ABS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'3상 전원박스 (이동식 동력 콘센트)'},
+      {name:'SP SPARE (좌)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'SP SPARE (우)',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',spare:true,note:'예비'},
+      {name:'39. 패스박스 × 2 (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스박스 2개 (자재 이송)'},
+      {name:'40. 패스박스 × 2 (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스박스 2개 (자재 이송)'},
+      {name:'41. 패스박스 × 2 (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스박스 2개'},
+      {name:'42. 패스박스 × 2 (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스박스 2개'},
+      {name:'43. 패스박스 × 2 (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스박스 2개'},
+      {name:'44. 패스박스 × 2 (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스박스 2개'},
+      {name:'45. 패스박스 × 2 (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스박스 2개'},
+      {name:'46. 패스스루 (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',note:'패스스루 (인원 또는 자재 통과)'},
+      {name:'47. SPARE (좌)',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/30AT',ic:'5kA',spare:true,note:'예비'},
+      {name:'48. SPARE (우)',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/30AT',ic:'5kA',spare:true,note:'예비'},
+      {name:'49. SPARE (좌)',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/30AT',ic:'5kA',spare:true,note:'예비'},
+      {name:'50. SPARE (우)',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/30AT',ic:'5kA',spare:true,note:'예비'},
+      {name:'51. SPARE (좌)',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/30AT',ic:'5kA',spare:true,note:'예비'},
+      {name:'52. SPARE (우)',type:'ELB',model:'52EGR',pole:'2P',spec:'50AF/30AT',ic:'5kA',spare:true,note:'예비'},
+      {name:'53. SPARE (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'54. SPARE (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'55. SPARE (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'56. SPARE (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SP SPARE (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SP SPARE (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SP SPARE (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SP SPARE (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SP SPARE (좌)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+      {name:'SP SPARE (우)',type:'ELB',model:'LRN32C',pole:'2P',spec:'30AF/20AT',ic:'2.5kA',spare:true,note:'예비'},
+    ],
+    noLower:true,
+  },
+  lv21_4:{
+    name:'PP-1C',
+    location:'지상 1층 VIAL 포장실',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 2-3 (비상부하 - 비상발전기 연계)',
+    main:{model:'ABN 604c',type:'MCCB',pole:'4P',af:'630AF',at:'500AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'1. 동결건조기 1',type:'ELB',model:'EBS 204c',pole:'4P',spec:'250AF/250AT',ic:'37kA',note:'동결건조기 #1 (Lyophilizer) - 중단 시 제품 손실 위험'},
+      {name:'2. 칠러 1',type:'ELB',model:'EBS 104c',pole:'4P',spec:'250AF/150AT',ic:'37kA',note:'칠러 #1 (동결건조기 #1 냉각용)'},
+      {name:'3. 동결건조기 2',type:'ELB',model:'EBS 204c',pole:'4P',spec:'250AF/250AT',ic:'37kA',note:'동결건조기 #2 (Lyophilizer)'},
+      {name:'4. 칠러 2',type:'ELB',model:'EBS 104c',pole:'4P',spec:'250AF/150AT',ic:'37kA',note:'칠러 #2 (동결건조기 #2 냉각용)'},
+      {name:'SP SPARE (좌)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',spare:true,note:'예비 (대용량)'},
+      {name:'SP SPARE (우)',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',spare:true,note:'예비 (대용량)'},
+    ],
+    noLower:true,
+  },
+  lv12_3:{
+    name:'PP-2A',
+    location:'지상 2층 원자재보관소 복도',
+    voltage:'3PH 4W 380/220V',
+    from:'LV 1-2',
+    main:{model:'ABN 604c',type:'MCCB',pole:'4P',af:'630AF',at:'500AT',ic:'37kA'},
+    metering:{ct:'N1·N2·N3·N0 (3상 4선 인입)',device:'-',indicator:'PL (표시등)'},
+    upper:[
+      {name:'SPD',type:'MCCB',model:'ABN 54c',pole:'4P',spec:'50AF/30AT',ic:'14kA',note:'서지보호 40kA'},
+      {name:'1. B+S 충전기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'B+S 충전기 (대용량)'},
+      {name:'2. O-Rabs',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/20AT',ic:'14kA',note:'격리형 무균조작 시스템'},
+      {name:'3. 고압증기멸균기',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'고압증기멸균기 (적색표기 - 주의)'},
+      {name:'4. Steam Air Mixer',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'스팀-에어 혼합기 (적색표기 - 주의)'},
+      {name:'5. CIP SKID',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'세척 시스템 (Clean-In-Place)'},
+      {name:'6. 혼합탱크 10L',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'10L 혼합탱크'},
+      {name:'7. 미분쇄 40L',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'40L 미분쇄기'},
+      {name:'8. 투석탱크',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'투석탱크 (Dialysis)'},
+      {name:'9. 혼합탱크 20L',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'20L 혼합탱크'},
+      {name:'10. 바이알세척기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'VIAL 세척기 (대용량)'},
+      {name:'11. 터널멸균기',type:'ELB',model:'EBS 204c',pole:'4P',spec:'250AF/175AT',ic:'37kA',note:'터널멸균기 (Tunnel Sterilizer - 대용량 핵심설비)'},
+      {name:'12. 충전기',type:'ELB',model:'EBS 104c',pole:'4P',spec:'125AF/75AT',ic:'37kA',note:'TP 라인 충전기 (대용량)'},
+      {name:'13. 캡핑기',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'캡핑기'},
+      {name:'14. 알루스',type:'ELB',model:'EBS 34c',pole:'4P',spec:'30AF/30AT',ic:'14kA',note:'알루스 (포장 보조)'},
+      {name:'15. ISOLATOR',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/50AT',ic:'18kA',note:'아이솔레이터 (격리 시스템)'},
+      {name:'16. ISOLATOR 공조기',type:'ELB',model:'EBS 54c',pole:'4P',spec:'50AF/30AT',ic:'18kA',note:'ISOLATOR 전용 공조기'},
+    ],
+    noLower:true,
+  }
+};
+
+// ═══ SEARCH FUNCTIONALITY ═══
+// 검색 인덱스 구축: PANELS(판넬) + D(큐비클/기기)
+function buildSearchIndex(){
+  var idx=[];
+  // 1) PANELS - 판넬 배치도가 있는 분전반/동력반
+  for(var pid in PANELS){
+    var p=PANELS[pid];
+    var loads=[];
+    ['upper','left','right'].forEach(function(sec){
+      if(p[sec])p[sec].forEach(function(it){if(it.name)loads.push(it.name+(it.note?' '+it.note:''))});
+    });
+    idx.push({
+      kind:'panel',
+      id:pid,
+      title:p.name,
+      loc:p.location||'',
+      from:p.from||'',
+      haystack:((p.name||'')+' '+(p.location||'')+' '+(p.from||'')+' '+loads.join(' ')).toLowerCase(),
+      loads:loads,
+      emg:(p.from||'').indexOf('비상')!==-1
+    });
+  }
+  // 2) D - 큐비클/기기 (단, PANELS에도 있는 id는 panel로만 표시)
+  for(var did in D){
+    if(PANELS[did])continue; // 판넬 배치도 있는 건 위에서 처리됨
+    var d=D[did];
+    var specStr='';for(var k in d.s){specStr+=k+' '+d.s[k]+' '}
+    idx.push({
+      kind:'cub',
+      id:did,
+      title:d.n,
+      loc:d.t||'',
+      haystack:((d.n||'')+' '+(d.t||'')+' '+specStr).toLowerCase(),
+      loads:[],
+      emg:(d.t||'').indexOf('비상')!==-1||specStr.indexOf('비상')!==-1
+    });
+  }
+  return idx;
+}
+var SEARCH_IDX=null;
+
+function doSearch(q){
+  if(!SEARCH_IDX)SEARCH_IDX=buildSearchIndex();
+  var clearBtn=document.getElementById('searchClear');
+  var box=document.getElementById('searchResults');
+  q=(q||'').trim().toLowerCase();
+  if(!q){clearBtn.style.display='none';box.innerHTML='';return}
+  clearBtn.style.display='block';
+
+  var hits=[];
+  SEARCH_IDX.forEach(function(e){
+    var pos=e.haystack.indexOf(q);
+    if(pos===-1)return;
+    // 어떤 부하/항목이 매칭됐는지 찾기
+    var matchedLoad='';
+    if(e.kind==='panel'){
+      for(var i=0;i<e.loads.length;i++){
+        if(e.loads[i].toLowerCase().indexOf(q)!==-1){matchedLoad=e.loads[i];break}
+      }
+    }
+    // 제목 매칭이면 우선순위 높음
+    var score=(e.title.toLowerCase().indexOf(q)!==-1)?0:1;
+    hits.push({e:e,matchedLoad:matchedLoad,score:score});
+  });
+
+  // 정렬: 제목매칭 우선, 그다음 종류(panel 먼저)
+  hits.sort(function(a,b){
+    if(a.score!==b.score)return a.score-b.score;
+    if(a.e.kind!==b.e.kind)return a.e.kind==='panel'?-1:1;
+    return 0;
+  });
+
+  if(hits.length===0){
+    box.innerHTML='<div class="sr-empty">"'+esc(q)+'"에 대한<br>검색 결과가 없습니다</div>';
+    return;
+  }
+
+  var html='<div class="sr-summary">검색 결과 '+hits.length+'건</div>';
+  hits.forEach(function(h){
+    var e=h.e;
+    var badge,badgeTxt;
+    if(e.kind==='panel'){badge=e.emg?'emg':'panel';badgeTxt=e.emg?'비상판넬':'판넬';}
+    else{badge='cub';badgeTxt='큐비클';}
+    var hitLine='';
+    if(h.matchedLoad && h.matchedLoad.toLowerCase()!==e.title.toLowerCase()){
+      hitLine='<div class="sr-hit">↳ '+esc(h.matchedLoad)+'</div>';
+    }
+    html+='<div class="sr-item" onclick="goSearchResult(\''+e.kind+'\',\''+e.id+'\')">'+
+      '<div class="sr-info">'+
+        '<span class="sr-badge '+badge+'">'+badgeTxt+'</span>'+
+        '<div class="sr-txt"><div class="sr-nm">'+esc(e.title)+'</div>'+
+        (e.loc?'<div class="sr-loc">'+esc(e.loc)+'</div>':'')+hitLine+'</div>'+
+      '</div>'+
+      '<span class="sr-arr">›</span>'+
+    '</div>';
+  });
+  box.innerHTML=html;
+}
+
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+
+function goSearchResult(kind,id){
+  // 판넬 배치도가 있으면 모달 열기, 큐비클이면 상세 표시
+  if(PANELS[id]){openFM(id);return}
+  if(D[id]){sd(id);return}
+}
+
+function clearSearch(){
+  document.getElementById('searchInput').value='';
+  doSearch('');
+}
+
+function closeFM(){document.getElementById('fm').classList.remove('show')}
+
+function openFM(id){
+  var p=PANELS[id];if(!p)return;
+  document.getElementById('fm-title').textContent=p.name+' 판넬 배치도';
+  document.getElementById('fm-sub').textContent=p.location+' | '+p.voltage;
+
+  var body=document.getElementById('fm-body');
+  var html='';
+
+  // ── Highlighted PANEL LOCATION + FROM ──
+  html+='<div class="fm-highlight">';
+  html+='<div class="fm-hl-item"><div class="lab">PANEL LOCATION</div><div class="val">'+p.location+'</div></div>';
+  html+='<div class="fm-hl-item"><div class="lab">FROM</div><div class="val">'+p.from+'</div></div>';
+  html+='</div>';
+
+  // Panel info card
+  html+='<div class="fm-info">';
+  html+='<div class="fi-row"><span class="fi-k">SERVICE VOLTAGE</span><span class="fi-v">'+p.voltage+' 60Hz</span></div>';
+  html+='<div class="fi-row"><span class="fi-k">MAIN</span><span class="fi-v">'+p.main.type+' '+p.main.model+' '+p.main.pole+' '+p.main.af+'/'+p.main.at+' '+p.main.ic+'</span></div>';
+  html+='<div class="fi-row"><span class="fi-k">인입선</span><span class="fi-v">L1(갈) L2(흑) L3(회) N(청)</span></div>';
+  if(p.metering){
+    html+='<div class="fi-row"><span class="fi-k">계측 CT</span><span class="fi-v">'+p.metering.ct+'</span></div>';
+    html+='<div class="fi-row"><span class="fi-k">계측기</span><span class="fi-v">'+p.metering.device+'</span></div>';
+    if(p.metering.indicator)html+='<div class="fi-row"><span class="fi-k">표시등</span><span class="fi-v">'+p.metering.indicator+'</span></div>';
+  }
+  html+='</div>';
+
+  // SVG panel layout
+  html+='<svg id="panelSvg" viewBox="0 0 380 '+(calcPanelHeight(p))+'" xmlns="http://www.w3.org/2000/svg" style="margin-top:8px"></svg>';
+
+  // Lower branch spec (only if has lower section)
+  if(!p.noLower && p.lowerSpec){
+    html+='<div class="fm-info" style="margin-top:8px"><div class="fi-row"><span class="fi-k">하단 분기 공통규격</span><span class="fi-v">'+p.lowerSpec+'</span></div></div>';
+  }
+
+  body.innerHTML=html;
+  document.getElementById('fm').classList.add('show');
+
+  // Draw the panel SVG
+  setTimeout(function(){drawPanel(p)},50);
+}
+
+function calcPanelHeight(p){
+  var upperH=p.upper.length*28+60;
+  if(p.noLower) return 80+upperH+30;
+  var outdoorH=p.outdoor?(p.outdoor.length*24+30):0;
+  var lowerRows=Math.max((p.left||[]).length,(p.right||[]).length);
+  var lowerH=lowerRows*24+60;
+  return 80+upperH+outdoorH+lowerH+40;
+}
+
+function drawPanel(p){
+  var svg=document.getElementById('panelSvg');if(!svg)return;
+  svg.innerHTML='';var g=el('g',{});svg.appendChild(g);
+  var W=380,cx=W/2,y=10;
+  var busX=cx;
+
+  // Panel outer frame
+  var totalH=calcPanelHeight(p);
+  g.appendChild(el('rect',{x:10,y:5,width:W-20,height:totalH-10,rx:6,fill:'#f8fafc',stroke:'var(--pbdr)','stroke-width':'1'}));
+
+  // Title
+  g.appendChild(tx(cx,y+12,p.name,{fill:'var(--accent)','font-size':'12px','font-weight':'700'}));
+  y+=28;
+
+  // MAIN breaker
+  g.appendChild(el('line',{x1:cx,y1:y,x2:cx,y2:y+10,stroke:'var(--bus)','stroke-width':'3'}));
+  y+=10;
+  var mainG=el('g',{class:'ng'});
+  mainG.appendChild(el('rect',{x:cx-40,y:y,width:80,height:26,rx:4,fill:'var(--bg2)',stroke:'var(--accent)','stroke-width':'1.5'}));
+  // MCCB symbol
+  var mx=cx-20,my=y+13;
+  mainG.appendChild(el('line',{x1:mx,y1:y+4,x2:mx,y2:my-6,stroke:'var(--green)','stroke-width':'1.2'}));
+  mainG.appendChild(el('line',{x1:mx,y1:my-6,x2:mx+4,y2:my+2,stroke:'var(--green)','stroke-width':'1.5'}));
+  mainG.appendChild(el('circle',{cx:mx,cy:my+4,r:1.5,fill:'var(--green)'}));
+  mainG.appendChild(el('line',{x1:mx,y1:my+5,x2:mx,y2:y+22,stroke:'var(--green)','stroke-width':'1.2'}));
+  mainG.appendChild(tx(cx+6,y+10,'MAIN '+p.main.af+'/'+p.main.at,{fill:'var(--text)','font-size':'8px','font-weight':'600'}));
+  mainG.appendChild(tx(cx+6,y+20,p.main.model+' '+p.main.ic,{fill:'var(--dim)','font-size':'7px'}));
+  g.appendChild(mainG);
+  y+=30;
+
+  // Vertical bus from main down
+  g.appendChild(el('line',{x1:cx,y1:y,x2:cx,y2:y+6,stroke:'var(--bus)','stroke-width':'3'}));
+  y+=6;
+
+  // ── Upper section (special circuits) ──
+  var upTop=y;
+  g.appendChild(tx(cx,y+8,'── 상단 특수/분기 회로 ──',{fill:'var(--dim)','font-size':'7.5px'}));
+  y+=18;
+  var upBusTop=y;
+  var upH=p.upper.length*28+10;
+  // Vertical bus for upper section
+  g.appendChild(el('line',{x1:cx,y1:upBusTop,x2:cx,y2:upBusTop+upH,stroke:'var(--bus)','stroke-width':'3'}));
+
+  p.upper.forEach(function(u,i){
+    var uy=upBusTop+6+i*28;
+    var isLeft=i%2===0;
+    var bx=isLeft?cx-140:cx+20;
+    var dir=isLeft?-1:1;
+
+    // Branch line
+    g.appendChild(el('line',{x1:cx,y1:uy+10,x2:isLeft?cx-14:cx+14,y2:uy+10,stroke:'var(--la)','stroke-width':'1'}));
+
+    // Small breaker box
+    var gr=el('g',{});
+    if(u.link)gr.setAttribute('class','ng');
+    var bCol=u.spare?'var(--dim)':(u.link?'#a855f7':'var(--accent)');
+    var bgFill=u.link?'#faf5ff':'var(--bg2)';
+    gr.appendChild(el('rect',{x:bx,y:uy,width:120,height:22,rx:3,fill:bgFill,stroke:bCol,'stroke-width':u.link?'1.2':'.8'}));
+
+    // Mini CB symbol
+    var scx=bx+(isLeft?108:12),scy=uy+11;
+    gr.appendChild(el('line',{x1:scx,y1:uy+3,x2:scx,y2:scy-4,stroke:u.spare?'var(--dim)':'var(--green)','stroke-width':'.8'}));
+    gr.appendChild(el('line',{x1:scx,y1:scy-4,x2:scx+3,y2:scy+2,stroke:u.spare?'var(--dim)':'var(--green)','stroke-width':'1'}));
+    gr.appendChild(el('circle',{cx:scx,cy:scy+3,r:1.2,fill:u.spare?'var(--dim)':'var(--green)'}));
+    gr.appendChild(el('line',{x1:scx,y1:scy+4,x2:scx,y2:uy+19,stroke:u.spare?'var(--dim)':'var(--green)','stroke-width':'.8'}));
+
+    // Text
+    var tx1=isLeft?bx+4:bx+22;
+    var nameColor=u.spare?'var(--dim)':(u.link?'#7c3aed':'var(--text)');
+    var nameText=u.link?(u.name+' ▸'):u.name;
+    // Dynamic font size: smaller if name is long
+    var fontSize=u.name.length>16?'6.5px':'7.5px';
+    gr.appendChild(tx(tx1,uy+8,nameText,{'text-anchor':'start',fill:nameColor,'font-size':fontSize,'font-weight':u.link?'700':'600'}));
+    gr.appendChild(tx(tx1,uy+17,u.type+' '+u.pole+' '+u.spec,{'text-anchor':'start',fill:'var(--dim)','font-size':'6.5px'}));
+
+    if(u.link){
+      gr.onclick=function(){closeFM();setTimeout(function(){openFM(u.link)},150)};
+    }
+    g.appendChild(gr);
+  });
+
+  y=upBusTop+upH+10;
+
+  // ── Outdoor lights section (OL1, OL2) ──
+  if(p.outdoor && p.outdoor.length>0){
+    g.appendChild(tx(cx,y+8,'── 옥외 외등 (MC + 타이머) ──',{fill:'#f59e0b','font-size':'7.5px','font-weight':'600'}));
+    y+=18;
+    var olBusTop=y;
+    var olH=p.outdoor.length*24+6;
+    g.appendChild(el('line',{x1:cx,y1:olBusTop,x2:cx,y2:olBusTop+olH,stroke:'var(--bus)','stroke-width':'3'}));
+
+    p.outdoor.forEach(function(o,i){
+      var oy=olBusTop+4+i*24;
+      var isLeft=i%2===0;
+      var bx=isLeft?20:cx+20;
+      g.appendChild(el('line',{x1:cx,y1:oy+8,x2:isLeft?cx-16:cx+16,y2:oy+8,stroke:'var(--la)','stroke-width':'1'}));
+      var gr=el('g',{});
+      gr.appendChild(el('rect',{x:bx,y:oy,width:cx-40,height:18,rx:3,fill:'#fef3c7',stroke:'#f59e0b','stroke-width':'.8'}));
+      // Mini CB
+      var scx=isLeft?cx-24:cx+24,scy=oy+9;
+      gr.appendChild(el('line',{x1:scx,y1:oy+3,x2:scx,y2:scy-3,stroke:'var(--green)','stroke-width':'.7'}));
+      gr.appendChild(el('line',{x1:scx,y1:scy-3,x2:scx+2,y2:scy+2,stroke:'var(--green)','stroke-width':'.8'}));
+      gr.appendChild(el('circle',{cx:scx,cy:scy+3,r:1,fill:'var(--green)'}));
+      gr.appendChild(el('line',{x1:scx,y1:scy+4,x2:scx,y2:oy+15,stroke:'var(--green)','stroke-width':'.7'}));
+      var tox=isLeft?bx+4:bx+16;
+      gr.appendChild(tx(tox,oy+7,o.name,{'text-anchor':'start',fill:'#92400e','font-size':'7px','font-weight':'700'}));
+      if(o.note)gr.appendChild(tx(tox,oy+14,o.note,{'text-anchor':'start',fill:'var(--dim)','font-size':'6px'}));
+      g.appendChild(gr);
+    });
+    y=olBusTop+olH+8;
+  }
+
+  // ── Lower section (only if not noLower) ──
+  if(!p.noLower && p.left && p.right){
+  g.appendChild(tx(cx,y+8,'── 하단 부하 회로 (ELB 2P 30AF/20AT) ──',{fill:'var(--dim)','font-size':'7.5px'}));
+  y+=18;
+  var lowBusTop=y;
+  var maxRows=Math.max(p.left.length,p.right.length);
+  var lowH=maxRows*24+10;
+
+  // Center vertical bus
+  g.appendChild(el('line',{x1:cx,y1:lowBusTop,x2:cx,y2:lowBusTop+lowH,stroke:'var(--bus)','stroke-width':'3'}));
+
+  // Left branches
+  p.left.forEach(function(b,i){
+    var by=lowBusTop+6+i*24;
+    g.appendChild(el('line',{x1:cx,y1:by+8,x2:cx-16,y2:by+8,stroke:'var(--la)','stroke-width':'1'}));
+    var gr=el('g',{});
+    var bCol=b.spare?'var(--dim)':'var(--accent)';
+    gr.appendChild(el('rect',{x:20,y:by,width:cx-40,height:18,rx:3,fill:'var(--bg2)',stroke:bCol,'stroke-width':'.8'}));
+    // Mini CB
+    var scx=cx-24,scy=by+9;
+    gr.appendChild(el('line',{x1:scx,y1:by+3,x2:scx,y2:scy-3,stroke:b.spare?'var(--dim)':'var(--green)','stroke-width':'.7'}));
+    gr.appendChild(el('line',{x1:scx,y1:scy-3,x2:scx+2,y2:scy+2,stroke:b.spare?'var(--dim)':'var(--green)','stroke-width':'.8'}));
+    gr.appendChild(el('circle',{cx:scx,cy:scy+3,r:1,fill:b.spare?'var(--dim)':'var(--green)'}));
+    gr.appendChild(el('line',{x1:scx,y1:scy+4,x2:scx,y2:by+15,stroke:b.spare?'var(--dim)':'var(--green)','stroke-width':'.7'}));
+    // Text
+    gr.appendChild(tx(24,by+7,b.name,{'text-anchor':'start',fill:b.spare?'var(--dim)':'var(--text)','font-size':'7px','font-weight':'600'}));
+    if(b.note)gr.appendChild(tx(24,by+14,b.note,{'text-anchor':'start',fill:'var(--dim)','font-size':'6px'}));
+    g.appendChild(gr);
+  });
+
+  // Right branches
+  p.right.forEach(function(b,i){
+    var by=lowBusTop+6+i*24;
+    g.appendChild(el('line',{x1:cx,y1:by+8,x2:cx+16,y2:by+8,stroke:'var(--la)','stroke-width':'1'}));
+    var gr=el('g',{});
+    var bCol=b.spare?'var(--dim)':'var(--accent)';
+    gr.appendChild(el('rect',{x:cx+20,y:by,width:cx-40,height:18,rx:3,fill:'var(--bg2)',stroke:bCol,'stroke-width':'.8'}));
+    // Mini CB
+    var scx=cx+24,scy=by+9;
+    gr.appendChild(el('line',{x1:scx,y1:by+3,x2:scx,y2:scy-3,stroke:b.spare?'var(--dim)':'var(--green)','stroke-width':'.7'}));
+    gr.appendChild(el('line',{x1:scx,y1:scy-3,x2:scx+2,y2:scy+2,stroke:b.spare?'var(--dim)':'var(--green)','stroke-width':'.8'}));
+    gr.appendChild(el('circle',{cx:scx,cy:scy+3,r:1,fill:b.spare?'var(--dim)':'var(--green)'}));
+    gr.appendChild(el('line',{x1:scx,y1:scy+4,x2:scx,y2:by+15,stroke:b.spare?'var(--dim)':'var(--green)','stroke-width':'.7'}));
+    // Text
+    gr.appendChild(tx(cx+36,by+7,b.name,{'text-anchor':'start',fill:b.spare?'var(--dim)':'var(--text)','font-size':'7px','font-weight':'600'}));
+    if(b.note)gr.appendChild(tx(cx+36,by+14,b.note,{'text-anchor':'start',fill:'var(--dim)','font-size':'6px'}));
+    g.appendChild(gr);
+  });
+
+  y=lowBusTop+lowH+10;
+  } // end !noLower
+
+  // NT / GT terminal bar
+  g.appendChild(el('rect',{x:40,y:y,width:130,height:14,rx:3,fill:'#dbeafe',stroke:'var(--accent)','stroke-width':'.5'}));
+  g.appendChild(tx(105,y+7,'NT (중성선 단자대)',{fill:'var(--accent)','font-size':'7px','font-weight':'500'}));
+  g.appendChild(el('rect',{x:210,y:y,width:130,height:14,rx:3,fill:'#dcfce7',stroke:'var(--green)','stroke-width':'.5'}));
+  g.appendChild(tx(275,y+7,'GT (접지 단자대)',{fill:'var(--green)','font-size':'7px','font-weight':'500'}));
+
+  svg.setAttribute('viewBox','0 0 380 '+(y+24));
+}
+</script>
+</body>
+</html>
